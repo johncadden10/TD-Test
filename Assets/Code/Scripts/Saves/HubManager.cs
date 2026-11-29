@@ -10,6 +10,7 @@ public class HubManager : MonoBehaviour
     [SerializeField] private GameObject worldSelectPanel;
     [SerializeField] private GameObject levelSelectPanel;
     [SerializeField] private GameObject loadoutPanel;
+    [SerializeField] private GameObject upgradeInfoPanel;
     [SerializeField] private GameObject ghostPanel;
 
     [Header("References")]
@@ -46,11 +47,11 @@ public class HubManager : MonoBehaviour
     // --- Hub ---
     public void ShowHub()
     {
-        hubPanel.SetActive(true);
-        worldSelectPanel.SetActive(false);
+        worldSelectPanel.SetActive(true);
         levelSelectPanel.SetActive(false);
         loadoutPanel.SetActive(false);
         ghostPanel.SetActive(false);
+        upgradeInfoPanel.SetActive(false);
     }
 
     public void OnMainMenuPressed()
@@ -62,14 +63,26 @@ public class HubManager : MonoBehaviour
     // --- Ghosts ---
     public void OnGhostsPressed()
     {
-        hubPanel.SetActive(false);
+        worldSelectPanel.SetActive(false);
         ghostPanel.SetActive(true);
     }
 
     public void OnBackFromGhosts()
     {
         ghostPanel.SetActive(false);
-        hubPanel.SetActive(true);
+        worldSelectPanel.SetActive(true);
+    }
+
+    public void OnLoadoutGhostsPressed()
+    {
+        loadoutPanel.SetActive(false);
+        ghostPanel.SetActive(true);
+    }
+
+    public void OnBackFromLoadoutGhosts()
+    {
+        ghostPanel.SetActive(false);
+        loadoutPanel.SetActive(true);
     }
 
     // --- Level Select ---
@@ -127,6 +140,7 @@ public class HubManager : MonoBehaviour
     public void OnBackFromLoadout()
     {
         loadoutPanel.SetActive(false);
+        upgradeInfoPanel.SetActive(false);
         levelSelectPanel.SetActive(true);
     }
 }

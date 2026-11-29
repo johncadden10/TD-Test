@@ -1,5 +1,13 @@
+using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.SceneManagement;
+
+public class LevelResult
+{
+    public string levelName;
+    public int essence;
+    public List<TowerDefinition> unlockedTowers = new List<TowerDefinition>();
+}
 
 public class LevelRewardManager : MonoBehaviour
 {
@@ -9,40 +17,44 @@ public class LevelRewardManager : MonoBehaviour
     [SerializeField] private TowerRegistry towerRegistry;
     [SerializeField] private string hubSceneName = "HubScene";
 
-    public static readonly System.Collections.Generic.List<string> newlyUnlocked = new System.Collections.Generic.List<string>();
+    private void Awake() { main = this; }
 
-    private void Awake()
+    // grants rewards, unlocks and saves. Does not change scene.
+    public LevelResult ApplyRewards(string levelId)
     {
-        main = this;
-    }
+        LevelResult result = new LevelResult();
 
-    public void CompleteLevel(string levelId)
-    {
-        SaveData save = SaveManager.main.CurrentSave;
         LevelDefinition level = levelRegistry.GetLevelById(levelId);
-        if (level == null) return;
+        if (level == null) return result; // testing from the Level scene: empty result
 
+        SaveData save = SaveManager.main.CurrentSave;
         int levelIndex = levelRegistry.GetGlobalLevelIndex(levelId);
 
-        // unlock next level
+        result.levelName = level.displayName;
+
         if (levelIndex + 1 > save.highestLevelUnlocked)
             save.highestLevelUnlocked = levelIndex + 1;
 
         save.essence += level.essenceReward;
+        result.essence = level.essenceReward;
 
-        // unlock ghosts tied to this level
-        newlyUnlocked.Clear();
         foreach (TowerDefinition t in towerRegistry.towers)
         {
             if (t.unlockedByDefault) continue;
-            if (t.unlockedAfterLevel > levelIndex) continue;   // not reached yet
+            if (t.unlockedAfterLevel > levelIndex) continue;
             if (save.unlockedTowers.Contains(t.towerId)) continue;
 
             save.unlockedTowers.Add(t.towerId);
-            newlyUnlocked.Add(t.displayName);
+            result.unlockedTowers.Add(t);
         }
 
         SaveManager.main.SaveCurrentSlot();
+        return result;
+    }
+
+    public void ReturnToHub()
+    {
+        GameSpeed.ClearPauses();
         SceneManager.LoadScene(hubSceneName);
     }
 }

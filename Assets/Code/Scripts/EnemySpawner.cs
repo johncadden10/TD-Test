@@ -97,6 +97,7 @@ public class EnemySpawner : MonoBehaviour
         {
             if (cleared)
             {
+                //if (LivesManager.main != null && LivesManager.main.CurrentLives <= 0) return;
                 victoryTriggered = true;
                 StartCoroutine(LoadVictoryScene());
             }
@@ -208,9 +209,8 @@ public class EnemySpawner : MonoBehaviour
 
     private IEnumerator LoadVictoryScene()
     {
-        Debug.Log($"Victory! Loading {victorySceneName} in {victoryDelay} seconds...");
         yield return new WaitForSeconds(victoryDelay);
-        LevelRewardManager.main.CompleteLevel(LevelSession.current != null ? LevelSession.current.levelId : "");
+        VictoryScreen.main.Show();
     }
 
     private int EnemiesPerWave(int waveIndex)
