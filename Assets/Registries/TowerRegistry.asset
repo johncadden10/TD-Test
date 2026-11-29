@@ -171,7 +171,7 @@ MonoBehaviour:
         displayName: Multi-Cloud
         description: Fires three clouds at once.
         cost: 900
-        ectoCost: 300
+        ectoCost: 375
         modifierPrefab: {fileID: 4914684363805038858, guid: 736c8d090b7ea8c44881590382199fb2, type: 3}
         icon: {fileID: 0}
     - pathId: vanish_path_2

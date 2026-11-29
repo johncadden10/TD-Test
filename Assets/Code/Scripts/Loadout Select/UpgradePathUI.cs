@@ -12,7 +12,6 @@ public class UpgradePathUI : MonoBehaviour
     [SerializeField] private GameObject upgradeInfoPanel;
     [SerializeField] private TextMeshProUGUI upgradeNameText;
     [SerializeField] private TextMeshProUGUI upgradeDescriptionText;
-    [SerializeField] private TextMeshProUGUI upgradeCostText;
 
     private TowerDefinition towerData;
 
@@ -53,6 +52,5 @@ public class UpgradePathUI : MonoBehaviour
         upgradeInfoPanel.SetActive(true);
         upgradeNameText.text = tier.displayName;
         upgradeDescriptionText.text = tier.description;
-        upgradeCostText.text = $"Cost: {tier.cost} Essence";
     }
 }
