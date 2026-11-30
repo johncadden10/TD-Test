@@ -153,20 +153,6 @@ MonoBehaviour:
       waves: {fileID: 11400000, guid: b304c963e3da3d94c84c85baf4b3bce4, type: 2}
       startingEcto: 125
       tutorial: {fileID: 0}
-    - levelId: world1_level10
-      displayName: Level 1-10
-      sceneName: Level
-      essenceReward: 500
-      worldIndex: 9
-      mapPosition: {x: 400, y: 400}
-      connections: 080000000a000000
-      preview: {fileID: 0}
-      enemyTypes: []
-      towerSlotCount: 4
-      layoutPrefab: {fileID: 2974435398913908714, guid: aebeaf340317aa64d8d835d15cebb75d, type: 3}
-      waves: {fileID: 11400000, guid: 9fed89c51412ffb43bd7a7cc0865aa07, type: 2}
-      startingEcto: 125
-      tutorial: {fileID: 0}
   - worldName: Mansion
     background: {fileID: 0}
     constellationColor: {r: 1, g: 0.71290123, b: 0, a: 0}
