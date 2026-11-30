@@ -12,6 +12,7 @@ public class BuildBar : MonoBehaviour
         {
             GameObject obj = Instantiate(buildButtonPrefab, container);
             obj.GetComponent<BuildButton>().Setup(entry, i++);
+            obj.AddComponent<TutorialTarget>().id = "build_slot_" + (i - 1);
         }
     }
 }

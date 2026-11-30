@@ -46,6 +46,8 @@ public class BuildManager : MonoBehaviour
         isDragging = false;
         pressStart = Input.mousePosition;
 
+        TutorialEvents.Raise("ghost_selected");
+
         previewRenderer.sprite = entry.tower.icon;
         previewRenderer.gameObject.SetActive(true);
     }

@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ad42f79113117ef459bcc4a10cee08e7, type: 3}
+  m_Name: TSPlaceGhost
+  m_EditorClassIdentifier: 
+  sequenceId: tutorial_level1
+  repeatable: 1
+  steps:
+  - text: Oh no! Stars are invading the sacred cemetery, do not let them reach the
+      end of the path!
+    highlightId: 
+    waitForEvent: 
+    freezeGame: 1
+    position: 1
+  - text: Ectoplasm is used to summon ghosts, and will naturally accumulate over
+      time.
+    highlightId: ecto_counter
+    waitForEvent: 
+    freezeGame: 0
+    position: 1
+  - text: Select the phantom to summon.
+    highlightId: build_slot_0
+    waitForEvent: ghost_selected
+    freezeGame: 1
+    position: 2
+  - text: Click the highlighted tile to summon the phantom.
+    highlightId: tutorial_tile_1
+    waitForEvent: ghost_placed
+    freezeGame: 1
+    position: 2
+  - text: Every ghost has its own set lifetime, and will expire once the timer is
+      up. Keep summoning ghosts to keep your defense strong!
+    highlightId: 
+    waitForEvent: ghost_placed
+    freezeGame: 0
+    position: 2

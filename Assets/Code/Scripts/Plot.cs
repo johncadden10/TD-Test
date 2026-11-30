@@ -7,6 +7,7 @@ public class Plot : MonoBehaviour
     [SerializeField] private SpriteRenderer sr;
     [SerializeField] private Color hoverColor;
     [SerializeField] private Color crucifixHoverColor = new Color(1f, 0.4f, 0.4f);
+    [SerializeField] private string tutorialTag;   // set to "grave" on the grave tile's bottom plot
 
     private GameObject tower;
     private Color startColor;
@@ -50,6 +51,10 @@ public class Plot : MonoBehaviour
         if (ghost != null) ghost.Initialize(entry.tower.towerId, entry.pathIndex);
 
         BuildManager.main.StartCooldown(entry); // starts when placed, not when picked up
+
+        TutorialEvents.Raise("ghost_placed");
+        if (!string.IsNullOrEmpty(tutorialTag))
+            TutorialEvents.Raise("ghost_placed:" + tutorialTag);
 
         sr.color = startColor;
         return true;

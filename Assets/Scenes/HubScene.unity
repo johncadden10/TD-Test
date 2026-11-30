@@ -271,7 +271,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &11190869
 RectTransform:
   m_ObjectHideFlags: 0
@@ -11018,6 +11018,7 @@ MonoBehaviour:
   worldSelectPanel: {fileID: 1191500587}
   levelSelectPanel: {fileID: 1853644112}
   loadoutPanel: {fileID: 1237417506}
+  upgradeInfoPanel: {fileID: 11190868}
   ghostPanel: {fileID: 1425923418}
   levelRegistry: {fileID: 11400000, guid: 6415ed83ee37a124c81ec0db8e5d948a, type: 2}
   towerRegistry: {fileID: 11400000, guid: 62c61d66db5d210428350d34783c5ae9, type: 2}

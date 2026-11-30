@@ -7,6 +7,7 @@ public static class StarModifiers
         if (group.belted && star.GetComponent<BeltedModifier>() == null)
         {
             star.AddComponent<BeltedModifier>();
+            StarIntroManager.Notify("belted", star.transform);
             AddOverlay(star, "BeltedOverlay",
                 visuals != null ? visuals.beltedOverlay : null,
                 visuals != null ? visuals.beltedColor : Color.gray,
@@ -16,6 +17,7 @@ public static class StarModifiers
         if (group.fused && star.GetComponent<FusionModifier>() == null)
         {
             star.AddComponent<FusionModifier>();
+            StarIntroManager.Notify("fused", star.transform);
             AddOverlay(star, "FusedOverlay",
                 visuals != null ? visuals.fusedOverlay : null,
                 visuals != null ? visuals.fusedColor : new Color(1f, 0.6f, 0.1f),
@@ -27,6 +29,7 @@ public static class StarModifiers
             ConstellationLink link = star.GetComponent<ConstellationLink>();
             if (link == null) link = star.AddComponent<ConstellationLink>();
             link.Setup(ahead, visuals); // ahead is null for the head
+            StarIntroManager.Notify("constellation", star.transform);
         }
 
         star.GetComponent<Health>().RefreshModifiers();

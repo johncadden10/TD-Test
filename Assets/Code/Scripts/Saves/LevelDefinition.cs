@@ -17,6 +17,7 @@ public class LevelDefinition
     public GameObject layoutPrefab;
     public WaveSet waves;
     public int startingEcto = 125;
+    public TutorialSequence tutorial;
 }
 
 [System.Serializable]

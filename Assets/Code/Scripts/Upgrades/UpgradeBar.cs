@@ -12,6 +12,7 @@ public class UpgradeBar : MonoBehaviour
         {
             GameObject obj = Instantiate(upgradeButtonPrefab, container);
             obj.GetComponent<UpgradeButton>().Setup(entry, i++);
-}
+            obj.AddComponent<TutorialTarget>().id = "upgrade_slot_" + (i - 1);
+        }
     }
 }
