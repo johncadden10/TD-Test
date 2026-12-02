@@ -10,6 +10,11 @@ public class UpgradeButton : MonoBehaviour
     [SerializeField] private Button button;
     [SerializeField] private TextMeshProUGUI keyText; // optional
 
+    [Header("Info")]
+    [SerializeField] private GameObject infoPanel;
+    [SerializeField] private TextMeshProUGUI infoNameText;
+    [SerializeField] private TextMeshProUGUI infoDescriptionText;
+
     private KeybindAction action;
     private LevelLoadout.Entry entry;
 
@@ -20,6 +25,9 @@ public class UpgradeButton : MonoBehaviour
         iconImage.sprite = e.tower.icon;
         button.onClick.AddListener(() => LevelUpgradeManager.main.TryBuyNext(entry));
         LevelUpgradeManager.main.onUpgradesChanged.AddListener(Refresh);
+        if (infoPanel != null) infoPanel.SetActive(false);
+        UpgradeInfoToggle.OnChanged += ApplyInfoState;
+        ApplyInfoState();
         KeybindManager.OnBindingsChanged += RefreshKey;
         RefreshKey();
         Refresh();
@@ -57,10 +65,37 @@ public class UpgradeButton : MonoBehaviour
         }
     }
 
-    private void OnDestroy() { KeybindManager.OnBindingsChanged -= RefreshKey; }
+    private void OnDestroy()
+    {
+        KeybindManager.OnBindingsChanged -= RefreshKey;
+        UpgradeInfoToggle.OnChanged -= ApplyInfoState;
+    }
 
     private void RefreshKey()
     {
         if (keyText != null) keyText.text = KeybindManager.KeyLabel(action);
+    }
+
+    private void RefreshInfo()
+    {
+        if (!UpgradeInfoToggle.ShowInfo || infoPanel == null) return;
+
+        UpgradeTier next = LevelUpgradeManager.main.GetNextTier(entry);
+
+        if (next == null)
+        {
+            infoNameText.text = "Maxed";
+            infoDescriptionText.text = "This ghost has every upgrade on its path.";
+            return;
+        }
+
+        infoNameText.text = next.displayName;
+        infoDescriptionText.text = next.description;
+    }
+
+    private void ApplyInfoState()
+    {
+        if (infoPanel != null) infoPanel.SetActive(UpgradeInfoToggle.ShowInfo);
+        RefreshInfo();
     }
 }

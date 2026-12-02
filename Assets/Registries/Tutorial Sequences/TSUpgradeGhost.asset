@@ -19,7 +19,7 @@ MonoBehaviour:
       on the loose dirt to activate the gravestone.
     highlightId: tutorial_tile_2
     waitForEvent: ghost_placed
-    delayBefore: 0
+    delayBefore: 3
     freezeGame: 1
     position: 2
   - text: Activated gravestones will periodically spawn souls that can be collected
