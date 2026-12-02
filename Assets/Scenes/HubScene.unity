@@ -6075,6 +6075,7 @@ GameObject:
   - component: {fileID: 475634071}
   - component: {fileID: 475634070}
   - component: {fileID: 475634069}
+  - component: {fileID: 475634072}
   m_Layer: 5
   m_Name: LoadoutBackButton
   m_TagString: Untagged
@@ -6196,6 +6197,22 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 475634067}
   m_CullTransparentMesh: 1
+--- !u!114 &475634072
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 475634067}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 779de01e19707c442aa8432029a33961, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sequence: {fileID: 11400000, guid: 9060a22909a0c814daaa1547053c4ef9, type: 2}
+  minLevelsCompleted: 1
+  minEssence: 0
+  delay: 0
 --- !u!1 &481316034
 GameObject:
   m_ObjectHideFlags: 0
@@ -10374,7 +10391,6 @@ GameObject:
   - component: {fileID: 1035129441}
   - component: {fileID: 1035129440}
   - component: {fileID: 1035129439}
-  - component: {fileID: 1035129442}
   m_Layer: 5
   m_Name: ConfirmLevelButton
   m_TagString: Untagged
@@ -10496,22 +10512,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1035129437}
   m_CullTransparentMesh: 1
---- !u!114 &1035129442
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1035129437}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 779de01e19707c442aa8432029a33961, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  sequence: {fileID: 11400000, guid: 9060a22909a0c814daaa1547053c4ef9, type: 2}
-  minLevelsCompleted: 1
-  minEssence: 0
-  delay: 0
 --- !u!1 &1035922561
 GameObject:
   m_ObjectHideFlags: 0

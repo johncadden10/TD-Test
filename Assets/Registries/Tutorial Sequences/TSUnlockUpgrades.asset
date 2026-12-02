@@ -28,7 +28,7 @@ MonoBehaviour:
     delayBefore: 0
     freezeGame: 0
     position: 1
-  - text: Select the phantom to view its upgrades
+  - text: Select the phantom to view its upgrades.
     highlightId: ghost_card_0
     waitForEvent: ghost_card_opened
     delayBefore: 0

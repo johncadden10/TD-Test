@@ -112,16 +112,26 @@ public abstract class Ghost : MonoBehaviour
     private bool isAttackAnimationPlaying = false;
     private List<GhostModifier> modifiers = new List<GhostModifier>();
 
+    private Transform lockedTarget;
+    private Vector2 lockedPos;
+    private bool hasLock;
+
     protected virtual void Start()
     {
         towerAnimator = GetComponent<TowerAnimator>();
         active.Add(this);
+        timeUntilFire = attackSpeed;   // ready to attack the moment a target is in range
         StartCoroutine(LifetimeCoroutine());
     }
 
     protected virtual void Update()
     {
+        if (lockedTarget != null) lockedPos = lockedTarget.position;
         if (IsStunned) return;
+
+        // the cooldown always charges, with or without a target
+        if (!isAttackAnimationPlaying)
+            timeUntilFire = Mathf.Min(timeUntilFire + HasteDelta, attackSpeed);
 
         if (target != null && !IsValidTarget(target)) target = null;
 
@@ -142,21 +152,21 @@ public abstract class Ghost : MonoBehaviour
             return;
         }
 
-        if (!isAttackAnimationPlaying)
-            timeUntilFire += HasteDelta;
-
         if (timeUntilFire >= attackSpeed && !isAttackAnimationPlaying)
         {
             if (towerAnimator != null)
             {
                 isAttackAnimationPlaying = true;
+                lockedTarget = target;
+                lockedPos = target.position;
+                hasLock = true;
                 towerAnimator.SetAttacking();
             }
             else
             {
                 Shoot();
+                timeUntilFire = 0f;
             }
-            timeUntilFire = 0f;
         }
     }
 
@@ -165,13 +175,35 @@ public abstract class Ghost : MonoBehaviour
 
     public virtual void OnAttackFire()
     {
-        if (target == null) return;
-        Shoot();
+        Transform original = target;
+        GameObject anchor = null;
+
+        if (lockedTarget != null)
+        {
+            target = lockedTarget;                       // the star it started aiming at, even out of range
+        }
+        else if (target == null && hasLock)
+        {
+            // the star died mid-animation: fire at where it was
+            anchor = new GameObject("AimAnchor");
+            anchor.transform.position = lockedPos;
+            target = anchor.transform;
+        }
+
+        if (target != null) Shoot();
+
+        if (anchor != null) Destroy(anchor);             // projectiles lose it and fly straight on
+        target = original;
+        lockedTarget = null;
+        hasLock = false;
     }
 
     public virtual void OnAttackEnd()
     {
         isAttackAnimationPlaying = false;
+        timeUntilFire = 0f;
+        lockedTarget = null;
+        hasLock = false;
     }
 
     private IEnumerator LifetimeCoroutine()

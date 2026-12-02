@@ -36,6 +36,7 @@ public class UpgradeTierButtonUI : MonoBehaviour
 
     public void OnTierPressed()
     {
+        TutorialEvents.Raise("loadout_tier_pressed");
         pathUI.ShowUpgradeInfo(tierData);
     }
 }

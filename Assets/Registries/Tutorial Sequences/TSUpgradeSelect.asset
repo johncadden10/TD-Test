@@ -26,7 +26,7 @@ MonoBehaviour:
   - text: Unlocked upgrades are highlighted in blue. You can view upgrade info by
       clicking on the individual tiers to make sure you take the right path.
     highlightId: 
-    waitForEvent: 
+    waitForEvent: loadout_tier_pressed
     delayBefore: 0
     freezeGame: 0
     position: 1
