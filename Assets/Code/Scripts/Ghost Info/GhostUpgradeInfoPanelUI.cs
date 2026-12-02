@@ -41,6 +41,7 @@ public class GhostUpgradeInfoPanelUI : MonoBehaviour
         {
             essenceText.text = $"Essence: {SaveManager.main.CurrentSave.essence}";
             purchaseButton.gameObject.SetActive(false);
+            TutorialEvents.Raise("upgrade_unlocked");
             detailUI.RefreshUpgradePaths(); // ← refresh tier colors after purchase
         }
         else

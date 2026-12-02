@@ -50,6 +50,7 @@ public class SelectedTowerSlotUI : MonoBehaviour
     {
         selectedPath = selectedPath == "path1" ? "path2" : "path1";
         upgradePathUI.Setup(towerData, selectedPath);
+        TutorialEvents.Raise("path_switched");
         RefreshPathButton();
     }
 

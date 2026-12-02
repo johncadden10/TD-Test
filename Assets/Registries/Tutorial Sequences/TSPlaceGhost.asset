@@ -13,33 +13,38 @@ MonoBehaviour:
   m_Name: TSPlaceGhost
   m_EditorClassIdentifier: 
   sequenceId: tutorial_level1
-  repeatable: 1
+  repeatable: 0
   steps:
   - text: Oh no! Stars are invading the sacred cemetery, do not let them reach the
       end of the path!
     highlightId: 
     waitForEvent: 
+    delayBefore: 0
     freezeGame: 1
     position: 1
   - text: Ectoplasm is used to summon ghosts, and will naturally accumulate over
       time.
     highlightId: ecto_counter
     waitForEvent: 
+    delayBefore: 0
     freezeGame: 0
     position: 1
   - text: Select the phantom to summon.
     highlightId: build_slot_0
     waitForEvent: ghost_selected
+    delayBefore: 3
     freezeGame: 1
     position: 2
   - text: Click the highlighted tile to summon the phantom.
     highlightId: tutorial_tile_1
     waitForEvent: ghost_placed
+    delayBefore: 0
     freezeGame: 1
     position: 2
   - text: Every ghost has its own set lifetime, and will expire once the timer is
       up. Keep summoning ghosts to keep your defense strong!
     highlightId: 
     waitForEvent: ghost_placed
+    delayBefore: 0
     freezeGame: 0
     position: 2

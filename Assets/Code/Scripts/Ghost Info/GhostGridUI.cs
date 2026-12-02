@@ -33,6 +33,7 @@ public class GhostGridUI : MonoBehaviour
     public void OnTowerSelected(TowerDefinition tower)
     {
         ghostDetailUI.Setup(tower, this);
+        TutorialEvents.Raise("ghost_card_opened");
         ghostDetailUI.gameObject.SetActive(true);
         gridContainer.gameObject.SetActive(false); // hide grid
     }

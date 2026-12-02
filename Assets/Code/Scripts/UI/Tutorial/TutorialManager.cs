@@ -20,6 +20,7 @@ public class TutorialManager : MonoBehaviour
     private readonly Queue<TutorialSequence> queue = new Queue<TutorialSequence>();
     private bool running, advance, skip;
     private string waitingEvent = "";
+    private TutorialSequence current;
 
     private void Awake()
     {
@@ -41,6 +42,7 @@ public class TutorialManager : MonoBehaviour
     public void Play(TutorialSequence sequence)
     {
         if (sequence == null || !TutorialProgress.Enabled) return;
+        if (current == sequence) return;
         if (!sequence.repeatable && TutorialProgress.SeenSequence(sequence.sequenceId)) return;
         if (queue.Contains(sequence)) return;
 
@@ -58,8 +60,8 @@ public class TutorialManager : MonoBehaviour
 
     private IEnumerator RunSequence(TutorialSequence seq)
     {
+        current = seq;
         skip = false;
-        root.SetActive(true);
 
         foreach (TutorialStep step in seq.steps)
         {
@@ -69,20 +71,37 @@ public class TutorialManager : MonoBehaviour
             waitingEvent = step.waitForEvent ?? "";
             bool isMessage = waitingEvent == "";
 
+            // wait with the tutorial UI hidden and the game running
+            if (step.delayBefore > 0f)
+            {
+                root.SetActive(false);
+
+                float t = 0f;
+                while (t < step.delayBefore && !advance)
+                {
+                    t += Time.deltaTime;
+                    yield return null;
+                }
+
+                // the player already did the action while we were waiting
+                if (advance) continue;
+            }
+
+            root.SetActive(true);
+
             bodyText.text = step.text;
             PositionTextBox(step.position);
-            clickCatcher.SetActive(isMessage);   // only message steps block clicks
+            clickCatcher.SetActive(isMessage);
             continueHint.SetActive(isMessage);
 
             if (step.freezeGame) GameSpeed.Freeze();
 
             while (!advance && !skip)
             {
-                // looked up every frame, so runtime-spawned targets get found
                 if (!string.IsNullOrEmpty(step.highlightId))
                 {
-                    Transform t = TutorialTarget.Find(step.highlightId);
-                    if (t != null) highlight.Show(t); else highlight.Hide();
+                    Transform target = TutorialTarget.Find(step.highlightId);
+                    if (target != null) highlight.Show(target); else highlight.Hide();
                 }
                 yield return null;
             }
@@ -93,6 +112,7 @@ public class TutorialManager : MonoBehaviour
 
         waitingEvent = "";
         root.SetActive(false);
+        current = null;
         TutorialProgress.MarkSequence(seq.sequenceId);
     }
 

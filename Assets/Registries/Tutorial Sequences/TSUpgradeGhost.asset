@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ad42f79113117ef459bcc4a10cee08e7, type: 3}
+  m_Name: TSUpgradeGhost
+  m_EditorClassIdentifier: 
+  sequenceId: tutorial_level2
+  repeatable: 0
+  steps:
+  - text: Grave tiles appear in various levels throughout the cemetery. Place a ghost
+      on the loose dirt to activate the gravestone.
+    highlightId: tutorial_tile_2
+    waitForEvent: ghost_placed
+    delayBefore: 0
+    freezeGame: 1
+    position: 2
+  - text: Activated gravestones will periodically spawn souls that can be collected
+      for additional ecto. Ghosts also cannot be summoned on the actual gravestone
+      itself.
+    highlightId: 
+    waitForEvent: 
+    delayBefore: 0
+    freezeGame: 0
+    position: 2
+  - text: Ecto is also used for upgrading ghosts. A ghost's upgrade button can be
+      found to the right of their summon button.
+    highlightId: upgrade_slot_0
+    waitForEvent: 
+    delayBefore: 6
+    freezeGame: 1
+    position: 1
+  - text: Save up enough ecto to purchase the upgrade.
+    highlightId: 
+    waitForEvent: upgrade_ghost
+    delayBefore: 0
+    freezeGame: 0
+    position: 2
+  - text: Ghost upgrades apply to each subsequent ghost summoned, and are needed
+      to defend against more difficult waves of stars.
+    highlightId: 
+    waitForEvent: 
+    delayBefore: 0
+    freezeGame: 0
+    position: 2

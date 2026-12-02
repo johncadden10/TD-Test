@@ -63,6 +63,7 @@ public class HubManager : MonoBehaviour
     // --- Ghosts ---
     public void OnGhostsPressed()
     {
+        TutorialEvents.Raise("ghosts_opened");
         worldSelectPanel.SetActive(false);
         ghostPanel.SetActive(true);
     }
@@ -108,6 +109,7 @@ public class HubManager : MonoBehaviour
         if (globalIndex > SaveManager.main.CurrentSave.highestLevelUnlocked)
             return;
 
+        TutorialEvents.Raise("level_selected");
         pendingLevel = level;
         levelSelectPanel.SetActive(false);
         loadoutPanel.SetActive(true);
@@ -116,6 +118,8 @@ public class HubManager : MonoBehaviour
 
     public void OnEnterLevel()
     {
+        TutorialEvents.Raise("level_entered");
+        
         LevelSession.current = pendingLevel;
         loadoutUI.CommitLoadout();
         SceneManager.LoadScene(pendingLevel.sceneName); // every level's sceneName is now "Level"

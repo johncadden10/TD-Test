@@ -42,6 +42,7 @@ public class LevelUpgradeManager : MonoBehaviour
 
         tiers[entry.tower.towerId] = GetTier(entry.tower.towerId) + 1;
         onUpgradesChanged.Invoke();
+        TutorialEvents.Raise("upgrade_ghost");
         return true;
     }
 }

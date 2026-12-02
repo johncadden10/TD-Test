@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ad42f79113117ef459bcc4a10cee08e7, type: 3}
+  m_Name: TSUpgradeSelect
+  m_EditorClassIdentifier: 
+  sequenceId: tutorial_hub2
+  repeatable: 0
+  steps:
+  - text: When picking ghosts to bring into battle, you must also choose which upgrade
+      path to bring. Click the path select button to pick the path of the upgrade
+      you just unlocked.
+    highlightId: path_select_button
+    waitForEvent: path_switched
+    delayBefore: 0
+    freezeGame: 0
+    position: 1
+  - text: Unlocked upgrades are highlighted in blue. You can view upgrade info by
+      clicking on the individual tiers to make sure you take the right path.
+    highlightId: 
+    waitForEvent: 
+    delayBefore: 0
+    freezeGame: 0
+    position: 1
+  - text: Star info can also be seen by clicking on stars shown on the right side
+      of the screen.
+    highlightId: 
+    waitForEvent: 
+    delayBefore: 0
+    freezeGame: 0
+    position: 1
+  - text: A ghost can only follow one line of upgrades in a level so pick carefully!
+    highlightId: 
+    waitForEvent: level_entered
+    delayBefore: 0
+    freezeGame: 0
+    position: 1

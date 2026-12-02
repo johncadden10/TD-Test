@@ -4,7 +4,8 @@ using UnityEngine;
 public class TutorialTrigger : MonoBehaviour
 {
     [SerializeField] private TutorialSequence sequence;
-    [SerializeField] private int minEssence;      // skip unless the player can actually do the step
+    [SerializeField] private int minLevelsCompleted;   // 1 = only after the first level is cleared
+    [SerializeField] private int minEssence;           // optional extra check
     [SerializeField] private float delay = 0.3f;
 
     private void OnEnable() { StartCoroutine(Fire()); }
@@ -13,7 +14,11 @@ public class TutorialTrigger : MonoBehaviour
     {
         yield return new WaitForSecondsRealtime(delay);
         if (TutorialManager.main == null) yield break;
-        if (minEssence > 0 && SaveManager.main.CurrentSave.essence < minEssence) yield break;
+
+        SaveData save = SaveManager.main.CurrentSave;
+        if (save.highestLevelUnlocked < minLevelsCompleted) yield break;
+        if (save.essence < minEssence) yield break;
+
         TutorialManager.main.Play(sequence);
     }
 }
