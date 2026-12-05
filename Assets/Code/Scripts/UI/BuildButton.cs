@@ -5,13 +5,15 @@ using TMPro;
 
 public class BuildButton : MonoBehaviour, IPointerDownHandler
 {
+    [Header("Visuals")]
+    [SerializeField] private Image backgroundImage;
     [SerializeField] private Image iconImage;
-    [SerializeField] private TextMeshProUGUI costText;
-    [SerializeField] private TextMeshProUGUI keyText;       // optional hotkey label
+    [SerializeField] private PriceTag priceTag;
+    [SerializeField] private TextMeshProUGUI keyText;
+
+    [Header("Cooldown")]
     [SerializeField] private Image cooldownOverlay;
     [SerializeField] private TextMeshProUGUI cooldownText;
-    [SerializeField] private Color affordableColor = Color.white;
-    [SerializeField] private Color unaffordableColor = new Color(1f, 1f, 1f, 0.5f);
 
     private LevelLoadout.Entry entry;
     private KeybindAction action;
@@ -21,7 +23,7 @@ public class BuildButton : MonoBehaviour, IPointerDownHandler
         entry = e;
         action = KeybindAction.BuildSlot1 + Mathf.Clamp(slotIndex, 0, 3);
         iconImage.sprite = e.tower.icon;
-        costText.text = e.tower.cost.ToString();
+        priceTag.SetPrice(e.tower.cost);
         RefreshKeyLabel();
     }
 
@@ -48,7 +50,10 @@ public class BuildButton : MonoBehaviour, IPointerDownHandler
         if (cooldownText != null)
             cooldownText.text = cooling ? Mathf.CeilToInt(remaining).ToString() : "";
 
-        iconImage.color = LevelManager.main.ecto >= entry.tower.cost ? affordableColor : unaffordableColor;
+        bool affordable = LevelManager.main.ecto >= entry.tower.cost;
+        GrayUI.Apply(backgroundImage, !affordable);
+        GrayUI.Apply(iconImage, !affordable);
+        priceTag.SetAffordable(affordable);
 
         if (KeybindManager.Pressed(action)) Activate(true);
     }
@@ -59,7 +64,6 @@ public class BuildButton : MonoBehaviour, IPointerDownHandler
         Activate(false);
     }
 
-    // identical checks for a click and a key press
     private void Activate(bool fromKeyboard)
     {
         if (BuildManager.main.IsOnCooldown(entry)) return;
