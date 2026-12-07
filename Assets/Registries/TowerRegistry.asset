@@ -23,6 +23,7 @@ MonoBehaviour:
     baseDamage: 4
     prefab: {fileID: 2866573512344937733, guid: 127fc7bb2ed1e8b44b9c784a6bdab18d, type: 3}
     icon: {fileID: 7263154431260547652, guid: a8edf187b2fdbe04c88c08fe4d211969, type: 3}
+    levelSlotSprite: {fileID: -8617918005485203862, guid: 392feef490ce84b4a8ba723234a5494d, type: 3}
     unlockedByDefault: 1
     unlockedAfterLevel: 0
     upgradePaths:
@@ -86,6 +87,7 @@ MonoBehaviour:
     baseDamage: 0
     prefab: {fileID: 8801678570361711476, guid: df494da4b4aa86c42a366810a50d1f88, type: 3}
     icon: {fileID: 4178998774675028891, guid: d83ee7849ea7ffd478eadf9795bef75a, type: 3}
+    levelSlotSprite: {fileID: 732032898, guid: 392feef490ce84b4a8ba723234a5494d, type: 3}
     unlockedByDefault: 0
     unlockedAfterLevel: 1
     upgradePaths:
@@ -148,6 +150,7 @@ MonoBehaviour:
     baseDamage: 3
     prefab: {fileID: 2866573512344937733, guid: 836361f9356a8104eb9ab27eeaea0d46, type: 3}
     icon: {fileID: -771845516268585335, guid: 9955d6b4d961c5545b656e5d97e545f5, type: 3}
+    levelSlotSprite: {fileID: -1801687828, guid: 392feef490ce84b4a8ba723234a5494d, type: 3}
     unlockedByDefault: 0
     unlockedAfterLevel: 2
     upgradePaths:
@@ -212,6 +215,7 @@ MonoBehaviour:
     baseDamage: 1
     prefab: {fileID: 4525154340494255734, guid: f55f1947629d3c64a9d48a0051395cff, type: 3}
     icon: {fileID: 21300000, guid: 5d7481682c04e6c46af82fed1133c09e, type: 3}
+    levelSlotSprite: {fileID: 755713471, guid: 392feef490ce84b4a8ba723234a5494d, type: 3}
     unlockedByDefault: 0
     unlockedAfterLevel: 3
     upgradePaths:
@@ -276,6 +280,7 @@ MonoBehaviour:
     baseDamage: 0
     prefab: {fileID: 6544359843665614805, guid: f32f060c7cbcc32499c8988d1a93a2ec, type: 3}
     icon: {fileID: 1731234740, guid: 87385522efc739a45a8214f27354887a, type: 3}
+    levelSlotSprite: {fileID: 2005962144, guid: 392feef490ce84b4a8ba723234a5494d, type: 3}
     unlockedByDefault: 0
     unlockedAfterLevel: 5
     upgradePaths:
@@ -341,6 +346,7 @@ MonoBehaviour:
     baseDamage: 0
     prefab: {fileID: 8310401880475599105, guid: 45c1c99cec321444f814af33a2835b1c, type: 3}
     icon: {fileID: 4559490955071778096, guid: 9c56f818206e0084890cc617ea36fc20, type: 3}
+    levelSlotSprite: {fileID: 103014184, guid: 392feef490ce84b4a8ba723234a5494d, type: 3}
     unlockedByDefault: 0
     unlockedAfterLevel: 7
     upgradePaths:
@@ -403,6 +409,7 @@ MonoBehaviour:
     baseDamage: 0
     prefab: {fileID: 4525154340494255734, guid: a00448043ceaa7f4c9435bd8f686ee60, type: 3}
     icon: {fileID: -2302556619345206245, guid: bf9a482b2ad82f349954ad5071c3f12c, type: 3}
+    levelSlotSprite: {fileID: -51500096, guid: 392feef490ce84b4a8ba723234a5494d, type: 3}
     unlockedByDefault: 0
     unlockedAfterLevel: 9
     upgradePaths:
@@ -464,6 +471,7 @@ MonoBehaviour:
     baseDamage: 0
     prefab: {fileID: 172405090663571643, guid: 829051b417f8d294faf07152e7bc12cc, type: 3}
     icon: {fileID: 3086133501085875104, guid: aa8eeff14fdec8749929a1e49424ad8c, type: 3}
+    levelSlotSprite: {fileID: -277448660, guid: 392feef490ce84b4a8ba723234a5494d, type: 3}
     unlockedByDefault: 0
     unlockedAfterLevel: 10
     upgradePaths:

@@ -7,7 +7,6 @@ public class BuildButton : MonoBehaviour, IPointerDownHandler
 {
     [Header("Visuals")]
     [SerializeField] private Image backgroundImage;
-    [SerializeField] private Image iconImage;
     [SerializeField] private PriceTag priceTag;
     [SerializeField] private TextMeshProUGUI keyText;
 
@@ -22,7 +21,7 @@ public class BuildButton : MonoBehaviour, IPointerDownHandler
     {
         entry = e;
         action = KeybindAction.BuildSlot1 + Mathf.Clamp(slotIndex, 0, 3);
-        iconImage.sprite = e.tower.icon;
+        backgroundImage.sprite = e.tower.levelSlotSprite;
         priceTag.SetPrice(e.tower.cost);
         RefreshKeyLabel();
     }
@@ -52,7 +51,6 @@ public class BuildButton : MonoBehaviour, IPointerDownHandler
 
         bool affordable = LevelManager.main.ecto >= entry.tower.cost;
         GrayUI.Apply(backgroundImage, !affordable);
-        GrayUI.Apply(iconImage, !affordable);
         priceTag.SetAffordable(affordable);
 
         if (KeybindManager.Pressed(action)) Activate(true);

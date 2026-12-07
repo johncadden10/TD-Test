@@ -69,8 +69,7 @@ public class UpgradeButton : MonoBehaviour
         {
             // maxed: normal colors, no price, not clickable
             tierImage.sprite = maxedSprite;
-            GrayUI.Apply(backgroundImage, false);
-            GrayUI.Apply(tierImage, false);
+            GrayUI.ApplyAll(gameObject, false);
             priceTag.gameObject.SetActive(false);
             button.interactable = false;
         }
@@ -82,8 +81,7 @@ public class UpgradeButton : MonoBehaviour
             bool usable = unlocked && canPay;
 
             tierImage.sprite = tierSprites[Mathf.Clamp(tier, 0, tierSprites.Length - 1)];
-            GrayUI.Apply(backgroundImage, !usable);
-            GrayUI.Apply(tierImage, !usable);
+            GrayUI.ApplyAll(gameObject, !usable);
 
             priceTag.gameObject.SetActive(unlocked);   // a tier that isn't unlocked shows no price
             priceTag.SetPrice(next.ectoCost);
@@ -110,7 +108,7 @@ public class UpgradeButton : MonoBehaviour
         if (next == null)
         {
             infoNameText.text = "Maxed";
-            infoDescriptionText.text = "This ghost has every upgrade on its path.";
+            infoDescriptionText.text = "This ghost has fully upgraded.";
             return;
         }
 

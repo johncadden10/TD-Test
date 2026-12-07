@@ -34,6 +34,7 @@ public class TowerDefinition
     public int baseDamage;
     public GameObject prefab;
     public Sprite icon;
+    public Sprite levelSlotSprite;
     public bool unlockedByDefault;
     public int unlockedAfterLevel;  // level index that unlocks this tower
     public List<UpgradePath> upgradePaths; // always 2 paths
