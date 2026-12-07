@@ -20,6 +20,7 @@ GameObject:
   - component: {fileID: -3231870518915188615}
   - component: {fileID: -3026267725638548003}
   - component: {fileID: 6774661144993894778}
+  - component: {fileID: -7401345325177618635}
   m_Layer: 6
   m_Name: Red Shooting Star
   m_TagString: Enemy
@@ -308,3 +309,16 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &-7401345325177618635
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3903896035924657682}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 151f3c34526205940b4d8422344b240f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  enemyId: red_shooting_star
