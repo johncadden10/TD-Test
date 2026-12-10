@@ -17,6 +17,6 @@ public class Menu : MonoBehaviour
 
     private void OnGUI()
     {
-        ectoUI.text = LevelManager.main.ecto.ToString();
+        ectoUI.text = LevelManager.main.ecto.ToString() + "@";
     }
 }

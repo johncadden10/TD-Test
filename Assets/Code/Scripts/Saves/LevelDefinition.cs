@@ -18,6 +18,7 @@ public class LevelDefinition
     public WaveSet waves;
     public int startingEcto = 125;
     public TutorialSequence tutorial;
+    public AudioClip music;   // leave empty to use the shared level track
 }
 
 [System.Serializable]
