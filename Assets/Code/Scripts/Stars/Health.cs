@@ -83,6 +83,8 @@ public class Health : MonoBehaviour
             prefab = EnemySpawner.Instance.DefaultDeathEffect;
         if (prefab == null) return;
 
+        AudioManager.Play("StarDestroy");
+
         GameObject fx = Instantiate(prefab, transform.position, Quaternion.identity);
         fx.transform.localScale = Vector3.one * deathEffectScale;
     }

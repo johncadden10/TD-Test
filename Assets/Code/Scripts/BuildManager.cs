@@ -47,6 +47,7 @@ public class BuildManager : MonoBehaviour
         pressStart = Input.mousePosition;
 
         TutorialEvents.Raise("ghost_selected");
+        AudioManager.Play("GhostSelect");
 
         previewRenderer.sprite = entry.tower.icon;
         previewRenderer.gameObject.SetActive(true);
@@ -119,7 +120,10 @@ public class BuildManager : MonoBehaviour
     public float CooldownRemaining(LevelLoadout.Entry entry)
     {
         if (cooldownEnd.TryGetValue(entry.tower.towerId, out float end))
+        {
             return Mathf.Max(0f, end - Time.time);
+        }
+            
         return 0f;
     }
 
@@ -134,7 +138,9 @@ public class BuildManager : MonoBehaviour
     public void StartCooldown(LevelLoadout.Entry entry)
     {
         if (entry.tower.placementCooldown > 0f)
+        {
             cooldownEnd[entry.tower.towerId] = Time.time + entry.tower.placementCooldown;
+        }
     }
 
     // called by Plot on click when something is selected (click-click mode)

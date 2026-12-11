@@ -56,6 +56,8 @@ public class Plot : MonoBehaviour
         if (!string.IsNullOrEmpty(tutorialTag))
             TutorialEvents.Raise("ghost_placed:" + tutorialTag);
 
+        AudioManager.Play("GhostSummon");
+
         sr.color = startColor;
         return true;
     }

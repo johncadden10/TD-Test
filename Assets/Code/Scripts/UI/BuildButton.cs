@@ -16,6 +16,7 @@ public class BuildButton : MonoBehaviour, IPointerDownHandler
 
     private LevelLoadout.Entry entry;
     private KeybindAction action;
+    private bool wasCooling;
 
     public void Setup(LevelLoadout.Entry e, int slotIndex)
     {
@@ -40,6 +41,8 @@ public class BuildButton : MonoBehaviour, IPointerDownHandler
 
         float remaining = BuildManager.main.CooldownRemaining(entry);
         bool cooling = remaining > 0f;
+        if (wasCooling && !cooling) AudioManager.Play("GhostReload");
+            wasCooling = cooling;
 
         if (cooldownOverlay != null)
         {

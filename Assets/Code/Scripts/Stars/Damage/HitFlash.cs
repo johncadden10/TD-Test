@@ -58,6 +58,7 @@ public class HitFlash : MonoBehaviour
         if (skipStatusDamage && info.fromStatus) return;
         timer = flashDuration;
         dirty = true;
+        AudioManager.Play("StarHit");
     }
 
     private void Update()
