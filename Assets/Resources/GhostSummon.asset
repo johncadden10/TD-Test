@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: GhostSummon
   m_EditorClassIdentifier: 
   clips:
-  - {fileID: 8300000, guid: 0691caea6a834454987c90e171c5bf0a, type: 3}
-  volume: 0.25
+  - {fileID: 8300000, guid: 6d0b1a8e4f59a71448f2bf1bad5c898c, type: 3}
+  volume: 0.2
   pitchRange: {x: 0.95, y: 1.05}
   minInterval: 0.05

@@ -286,6 +286,7 @@ GameObject:
   - component: {fileID: 2673676654617777805}
   - component: {fileID: 2860053248867800382}
   - component: {fileID: 2479281202594516192}
+  - component: {fileID: 999627243297148891}
   m_Layer: 5
   m_Name: ControlsTabButton
   m_TagString: Untagged
@@ -407,6 +408,19 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+--- !u!114 &999627243297148891
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 352767169363879432}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7aac68dd4e2fbf74c8ebf36a2529b892, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sound: {fileID: 11400000, guid: ff3593864c8e1c24aa0be6223b973bad, type: 2}
 --- !u!1 &371453098126182588
 GameObject:
   m_ObjectHideFlags: 0
@@ -1121,6 +1135,7 @@ GameObject:
   - component: {fileID: 5881364961641178752}
   - component: {fileID: 4172503351799639526}
   - component: {fileID: 3166002783277743130}
+  - component: {fileID: 8989865462361937576}
   m_Layer: 5
   m_Name: KeyButton
   m_TagString: Untagged
@@ -1242,6 +1257,19 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+--- !u!114 &8989865462361937576
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 923728711826128339}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7aac68dd4e2fbf74c8ebf36a2529b892, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sound: {fileID: 11400000, guid: ff3593864c8e1c24aa0be6223b973bad, type: 2}
 --- !u!1 &1238453605051350006
 GameObject:
   m_ObjectHideFlags: 0
@@ -1254,6 +1282,7 @@ GameObject:
   - component: {fileID: 8201265246376695309}
   - component: {fileID: 9191435962958170713}
   - component: {fileID: 3423162908886713604}
+  - component: {fileID: 4322226765138243967}
   m_Layer: 5
   m_Name: KeyButton
   m_TagString: Untagged
@@ -1375,6 +1404,19 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+--- !u!114 &4322226765138243967
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1238453605051350006}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7aac68dd4e2fbf74c8ebf36a2529b892, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sound: {fileID: 11400000, guid: ff3593864c8e1c24aa0be6223b973bad, type: 2}
 --- !u!1 &1331345011698715183
 GameObject:
   m_ObjectHideFlags: 0
@@ -1768,6 +1810,7 @@ GameObject:
   - component: {fileID: 2308305047555103132}
   - component: {fileID: 8659774471438822486}
   - component: {fileID: 8110851913372807395}
+  - component: {fileID: 713065790449350488}
   m_Layer: 5
   m_Name: KeyButton
   m_TagString: Untagged
@@ -1889,6 +1932,19 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+--- !u!114 &713065790449350488
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1521740152024152409}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7aac68dd4e2fbf74c8ebf36a2529b892, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sound: {fileID: 11400000, guid: ff3593864c8e1c24aa0be6223b973bad, type: 2}
 --- !u!1 &1554880573937642406
 GameObject:
   m_ObjectHideFlags: 0
@@ -1976,6 +2032,7 @@ GameObject:
   - component: {fileID: 2170041517640936560}
   - component: {fileID: 2953681874976103970}
   - component: {fileID: 7732711203010006824}
+  - component: {fileID: 5324423806182010338}
   m_Layer: 5
   m_Name: KeyButton
   m_TagString: Untagged
@@ -2097,6 +2154,19 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+--- !u!114 &5324423806182010338
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1583258502819939613}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7aac68dd4e2fbf74c8ebf36a2529b892, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sound: {fileID: 11400000, guid: ff3593864c8e1c24aa0be6223b973bad, type: 2}
 --- !u!1 &1629768507290060631
 GameObject:
   m_ObjectHideFlags: 0
@@ -2383,6 +2453,7 @@ GameObject:
   - component: {fileID: 3466938442930185958}
   - component: {fileID: 2587320694778284681}
   - component: {fileID: 7841525643262665132}
+  - component: {fileID: 4930649343266773035}
   m_Layer: 5
   m_Name: ExitButton
   m_TagString: Untagged
@@ -2504,6 +2575,19 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+--- !u!114 &4930649343266773035
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2049478635460015316}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7aac68dd4e2fbf74c8ebf36a2529b892, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sound: {fileID: 11400000, guid: ff3593864c8e1c24aa0be6223b973bad, type: 2}
 --- !u!1 &2247329557651785751
 GameObject:
   m_ObjectHideFlags: 0
@@ -2765,6 +2849,7 @@ GameObject:
   - component: {fileID: 501681714846127728}
   - component: {fileID: 3602629690868915950}
   - component: {fileID: 8169708078208679868}
+  - component: {fileID: 8391447729388061264}
   m_Layer: 5
   m_Name: ResumeButton
   m_TagString: Untagged
@@ -2886,6 +2971,19 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+--- !u!114 &8391447729388061264
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2593468842179624869}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7aac68dd4e2fbf74c8ebf36a2529b892, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sound: {fileID: 11400000, guid: ff3593864c8e1c24aa0be6223b973bad, type: 2}
 --- !u!1 &2760793330820488310
 GameObject:
   m_ObjectHideFlags: 0
@@ -3223,7 +3321,7 @@ MonoBehaviour:
   channel: 1
   slider: {fileID: 4817648373153311700}
   valueText: {fileID: 3644479004823995523}
-  previewSound: {fileID: 0}
+  previewSound: {fileID: 11400000, guid: ff3593864c8e1c24aa0be6223b973bad, type: 2}
 --- !u!1 &2854986817268133905
 GameObject:
   m_ObjectHideFlags: 0
@@ -3594,6 +3692,7 @@ GameObject:
   - component: {fileID: 7084260872241548661}
   - component: {fileID: 7561711914601476642}
   - component: {fileID: 6004952400985853150}
+  - component: {fileID: 5823934105282478451}
   m_Layer: 5
   m_Name: KeyButton
   m_TagString: Untagged
@@ -3715,6 +3814,19 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+--- !u!114 &5823934105282478451
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3780615495245318373}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7aac68dd4e2fbf74c8ebf36a2529b892, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sound: {fileID: 11400000, guid: ff3593864c8e1c24aa0be6223b973bad, type: 2}
 --- !u!1 &3822711857952350975
 GameObject:
   m_ObjectHideFlags: 0
@@ -3883,6 +3995,7 @@ GameObject:
   - component: {fileID: 3921723199554298125}
   - component: {fileID: 2504595057837269022}
   - component: {fileID: 4051428179726012853}
+  - component: {fileID: 3861320873729130745}
   m_Layer: 5
   m_Name: AudioTabButton
   m_TagString: Untagged
@@ -4004,6 +4117,19 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+--- !u!114 &3861320873729130745
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4123071560737484808}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7aac68dd4e2fbf74c8ebf36a2529b892, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sound: {fileID: 11400000, guid: ff3593864c8e1c24aa0be6223b973bad, type: 2}
 --- !u!1 &4151993965466897591
 GameObject:
   m_ObjectHideFlags: 0
@@ -4363,6 +4489,7 @@ GameObject:
   - component: {fileID: 3664994895872032227}
   - component: {fileID: 4017950240395527056}
   - component: {fileID: 8401480165152955303}
+  - component: {fileID: 5278128918196966966}
   m_Layer: 5
   m_Name: KeyButton
   m_TagString: Untagged
@@ -4484,6 +4611,19 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+--- !u!114 &5278128918196966966
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4350889582963155578}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7aac68dd4e2fbf74c8ebf36a2529b892, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sound: {fileID: 11400000, guid: ff3593864c8e1c24aa0be6223b973bad, type: 2}
 --- !u!1 &4421040404367689902
 GameObject:
   m_ObjectHideFlags: 0
@@ -4837,6 +4977,7 @@ GameObject:
   - component: {fileID: 2537511371733301360}
   - component: {fileID: 8127060644437445153}
   - component: {fileID: 4613139958792041681}
+  - component: {fileID: 545853149851144392}
   m_Layer: 5
   m_Name: KeyButton
   m_TagString: Untagged
@@ -4958,6 +5099,19 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+--- !u!114 &545853149851144392
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4921773586028711182}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7aac68dd4e2fbf74c8ebf36a2529b892, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sound: {fileID: 11400000, guid: ff3593864c8e1c24aa0be6223b973bad, type: 2}
 --- !u!1 &4931962031374566668
 GameObject:
   m_ObjectHideFlags: 0
@@ -4970,6 +5124,7 @@ GameObject:
   - component: {fileID: 1729591821140667249}
   - component: {fileID: 2917783655036317966}
   - component: {fileID: 7820771043823129111}
+  - component: {fileID: 4741941114174358840}
   m_Layer: 5
   m_Name: ResetButton
   m_TagString: Untagged
@@ -5091,6 +5246,19 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+--- !u!114 &4741941114174358840
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4931962031374566668}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7aac68dd4e2fbf74c8ebf36a2529b892, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sound: {fileID: 11400000, guid: ff3593864c8e1c24aa0be6223b973bad, type: 2}
 --- !u!1 &5360346335909860340
 GameObject:
   m_ObjectHideFlags: 0
@@ -5295,6 +5463,7 @@ GameObject:
   - component: {fileID: 4290259766097888061}
   - component: {fileID: 7773516835956559057}
   - component: {fileID: 3841756991902541725}
+  - component: {fileID: 6645520532832025149}
   m_Layer: 5
   m_Name: SettingsButton
   m_TagString: Untagged
@@ -5416,6 +5585,19 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+--- !u!114 &6645520532832025149
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5430373237490663197}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7aac68dd4e2fbf74c8ebf36a2529b892, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sound: {fileID: 11400000, guid: ff3593864c8e1c24aa0be6223b973bad, type: 2}
 --- !u!1 &5483189850821229128
 GameObject:
   m_ObjectHideFlags: 0
@@ -5704,6 +5886,7 @@ GameObject:
   - component: {fileID: 8265742000356058981}
   - component: {fileID: 3868596292202093008}
   - component: {fileID: 2050493516944443609}
+  - component: {fileID: 8881540781891474224}
   m_Layer: 5
   m_Name: KeyButton
   m_TagString: Untagged
@@ -5825,6 +6008,19 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+--- !u!114 &8881540781891474224
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5575694828488804820}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7aac68dd4e2fbf74c8ebf36a2529b892, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sound: {fileID: 11400000, guid: ff3593864c8e1c24aa0be6223b973bad, type: 2}
 --- !u!1 &5915848640180936479
 GameObject:
   m_ObjectHideFlags: 0
@@ -6271,6 +6467,7 @@ GameObject:
   - component: {fileID: 4822495709103074389}
   - component: {fileID: 4091026151917467261}
   - component: {fileID: 145353680752181238}
+  - component: {fileID: 2902836763622748174}
   m_Layer: 5
   m_Name: StayButton
   m_TagString: Untagged
@@ -6392,6 +6589,19 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+--- !u!114 &2902836763622748174
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6302885550851582131}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7aac68dd4e2fbf74c8ebf36a2529b892, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sound: {fileID: 11400000, guid: ff3593864c8e1c24aa0be6223b973bad, type: 2}
 --- !u!1 &6412341892401223146
 GameObject:
   m_ObjectHideFlags: 0
@@ -7832,6 +8042,7 @@ GameObject:
   - component: {fileID: 5909010213824741990}
   - component: {fileID: 6731946725905475969}
   - component: {fileID: 7350958338703759869}
+  - component: {fileID: 42249564369696607}
   m_Layer: 5
   m_Name: KeyButton
   m_TagString: Untagged
@@ -7953,6 +8164,19 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+--- !u!114 &42249564369696607
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7748454411618957983}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7aac68dd4e2fbf74c8ebf36a2529b892, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sound: {fileID: 11400000, guid: ff3593864c8e1c24aa0be6223b973bad, type: 2}
 --- !u!1 &7974765364874648836
 GameObject:
   m_ObjectHideFlags: 0
@@ -8260,6 +8484,7 @@ GameObject:
   - component: {fileID: 5802373157621991549}
   - component: {fileID: 6868406604572217702}
   - component: {fileID: 9206371454323553386}
+  - component: {fileID: 3125012948799050477}
   m_Layer: 5
   m_Name: KeyButton
   m_TagString: Untagged
@@ -8381,6 +8606,19 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+--- !u!114 &3125012948799050477
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8633507996187334503}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7aac68dd4e2fbf74c8ebf36a2529b892, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sound: {fileID: 11400000, guid: ff3593864c8e1c24aa0be6223b973bad, type: 2}
 --- !u!1 &8733668083649473962
 GameObject:
   m_ObjectHideFlags: 0
@@ -8429,6 +8667,7 @@ GameObject:
   - component: {fileID: 5748298838522980524}
   - component: {fileID: 4998232412243319267}
   - component: {fileID: 6041666421628173254}
+  - component: {fileID: 7774502212157809409}
   m_Layer: 5
   m_Name: SettingsBackButton
   m_TagString: Untagged
@@ -8550,6 +8789,19 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+--- !u!114 &7774502212157809409
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8951091745975019642}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7aac68dd4e2fbf74c8ebf36a2529b892, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sound: {fileID: 11400000, guid: ff3593864c8e1c24aa0be6223b973bad, type: 2}
 --- !u!1 &8975999634127128667
 GameObject:
   m_ObjectHideFlags: 0

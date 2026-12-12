@@ -23,9 +23,12 @@ MonoBehaviour:
     clip: {fileID: 8300000, guid: ac8b39613aabf5943bfacca1f0fbf147, type: 3}
     volume: 0.5
   soundEffects:
+  - {fileID: 11400000, guid: ff3593864c8e1c24aa0be6223b973bad, type: 2}
   - {fileID: 11400000, guid: 583d6698d91a5ce4f8bfaac351a171b6, type: 2}
   - {fileID: 11400000, guid: 585bd3b46a245334f8f3f0840093116e, type: 2}
   - {fileID: 11400000, guid: aa292f6502ae5ef4181d15a0778875af, type: 2}
   - {fileID: 11400000, guid: 29a72dfbbeac52a4084ed91d9a9f1686, type: 2}
   - {fileID: 11400000, guid: 0026e857b4760fd4598451cd7f6804ff, type: 2}
+  - {fileID: 11400000, guid: 98ec63d2abd82c74fb04fb0ab76931f4, type: 2}
+  - {fileID: 11400000, guid: 8e7073c7df66fa24b8add677d8abc159, type: 2}
   musicFadeTime: 1

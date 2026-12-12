@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 2663156670055086100}
   - component: {fileID: 9170709758139156519}
   - component: {fileID: 5699926149575146893}
+  - component: {fileID: -1861837256359558864}
   m_Layer: 5
   m_Name: PauseButton
   m_TagString: Untagged
@@ -133,6 +134,19 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
+--- !u!114 &-1861837256359558864
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 795367173302001875}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7aac68dd4e2fbf74c8ebf36a2529b892, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sound: {fileID: 11400000, guid: ff3593864c8e1c24aa0be6223b973bad, type: 2}
 --- !u!1 &8593180423497561134
 GameObject:
   m_ObjectHideFlags: 0

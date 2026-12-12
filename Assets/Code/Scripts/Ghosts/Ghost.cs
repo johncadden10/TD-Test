@@ -270,6 +270,8 @@ public abstract class Ghost : MonoBehaviour
         wasStunned = false;
         SetSpriteAlpha(1f);
 
+        AudioManager.Play("GhostExpire");
+
         enabled = false;
 
         if (towerAnimator != null)

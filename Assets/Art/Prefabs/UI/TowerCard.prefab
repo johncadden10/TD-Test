@@ -150,6 +150,7 @@ GameObject:
   - component: {fileID: 2490084661424750832}
   - component: {fileID: 5522425345622362251}
   - component: {fileID: 1639687079402740766}
+  - component: {fileID: 4785044909447718153}
   m_Layer: 5
   m_Name: TowerCard
   m_TagString: Untagged
@@ -287,3 +288,16 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+--- !u!114 &4785044909447718153
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2515471303689748178}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7aac68dd4e2fbf74c8ebf36a2529b892, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sound: {fileID: 11400000, guid: ff3593864c8e1c24aa0be6223b973bad, type: 2}

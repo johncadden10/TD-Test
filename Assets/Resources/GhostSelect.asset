@@ -12,7 +12,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d820836ab71e1b64cb5b3e138017886c, type: 3}
   m_Name: GhostSelect
   m_EditorClassIdentifier: 
-  clips: []
-  volume: 1
-  pitchRange: {x: 0.95, y: 1.05}
-  minInterval: 0.05
+  clips:
+  - {fileID: 8300000, guid: 27ccbf5887bfe184590c265376eb75b6, type: 3}
+  volume: 0.05
+  pitchRange: {x: 0.8, y: 1}
+  minInterval: 0.02

@@ -150,6 +150,7 @@ GameObject:
   - component: {fileID: 5663033817442320170}
   - component: {fileID: 2451949170351767306}
   - component: {fileID: 9069053574705751443}
+  - component: {fileID: 4744756110494756265}
   m_Layer: 5
   m_Name: GhostGridCard
   m_TagString: Untagged
@@ -300,6 +301,19 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+--- !u!114 &4744756110494756265
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3265082561328427766}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7aac68dd4e2fbf74c8ebf36a2529b892, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sound: {fileID: 11400000, guid: ff3593864c8e1c24aa0be6223b973bad, type: 2}
 --- !u!1 &4276478270217779994
 GameObject:
   m_ObjectHideFlags: 0

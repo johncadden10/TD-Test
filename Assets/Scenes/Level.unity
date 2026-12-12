@@ -1147,6 +1147,7 @@ GameObject:
   - component: {fileID: 473721056}
   - component: {fileID: 473721055}
   - component: {fileID: 473721054}
+  - component: {fileID: 473721058}
   m_Layer: 5
   m_Name: UpgradeInfoButton
   m_TagString: Untagged
@@ -1269,6 +1270,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 473721052}
   m_CullTransparentMesh: 1
+--- !u!114 &473721058
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 473721052}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7aac68dd4e2fbf74c8ebf36a2529b892, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sound: {fileID: 11400000, guid: ff3593864c8e1c24aa0be6223b973bad, type: 2}
 --- !u!1 &483298877
 GameObject:
   m_ObjectHideFlags: 0

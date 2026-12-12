@@ -448,6 +448,7 @@ GameObject:
   - component: {fileID: 13652340}
   - component: {fileID: 13652339}
   - component: {fileID: 13652338}
+  - component: {fileID: 13652342}
   m_Layer: 5
   m_Name: Upgrade 2-2
   m_TagString: Untagged
@@ -586,6 +587,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 13652336}
   m_CullTransparentMesh: 1
+--- !u!114 &13652342
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 13652336}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7aac68dd4e2fbf74c8ebf36a2529b892, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sound: {fileID: 11400000, guid: ff3593864c8e1c24aa0be6223b973bad, type: 2}
 --- !u!1 &17445045
 GameObject:
   m_ObjectHideFlags: 0
@@ -849,6 +863,7 @@ GameObject:
   - component: {fileID: 36688586}
   - component: {fileID: 36688585}
   - component: {fileID: 36688584}
+  - component: {fileID: 36688588}
   m_Layer: 5
   m_Name: Upgrade 2-3
   m_TagString: Untagged
@@ -987,6 +1002,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 36688582}
   m_CullTransparentMesh: 1
+--- !u!114 &36688588
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 36688582}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7aac68dd4e2fbf74c8ebf36a2529b892, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sound: {fileID: 11400000, guid: ff3593864c8e1c24aa0be6223b973bad, type: 2}
 --- !u!1 &40768578
 GameObject:
   m_ObjectHideFlags: 0
@@ -1132,6 +1160,7 @@ GameObject:
   - component: {fileID: 51314633}
   - component: {fileID: 51314632}
   - component: {fileID: 51314631}
+  - component: {fileID: 51314635}
   m_Layer: 5
   m_Name: Tier2Button
   m_TagString: Untagged
@@ -1270,6 +1299,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 51314629}
   m_CullTransparentMesh: 1
+--- !u!114 &51314635
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 51314629}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7aac68dd4e2fbf74c8ebf36a2529b892, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sound: {fileID: 11400000, guid: ff3593864c8e1c24aa0be6223b973bad, type: 2}
 --- !u!1 &54589725
 GameObject:
   m_ObjectHideFlags: 0
@@ -1320,6 +1362,7 @@ GameObject:
   - component: {fileID: 57930775}
   - component: {fileID: 57930774}
   - component: {fileID: 57930773}
+  - component: {fileID: 57930777}
   m_Layer: 5
   m_Name: PurchaseButton
   m_TagString: Untagged
@@ -1441,6 +1484,19 @@ RectTransform:
   m_AnchoredPosition: {x: 733, y: -390}
   m_SizeDelta: {x: 160, y: 80}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &57930777
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 57930772}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7aac68dd4e2fbf74c8ebf36a2529b892, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sound: {fileID: 11400000, guid: ff3593864c8e1c24aa0be6223b973bad, type: 2}
 --- !u!1 &97188192
 GameObject:
   m_ObjectHideFlags: 0
@@ -2319,6 +2375,7 @@ GameObject:
   - component: {fileID: 176367488}
   - component: {fileID: 176367487}
   - component: {fileID: 176367486}
+  - component: {fileID: 176367489}
   m_Layer: 5
   m_Name: LevelSelectBackButton
   m_TagString: Untagged
@@ -2440,6 +2497,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 176367484}
   m_CullTransparentMesh: 1
+--- !u!114 &176367489
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 176367484}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7aac68dd4e2fbf74c8ebf36a2529b892, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sound: {fileID: 11400000, guid: ff3593864c8e1c24aa0be6223b973bad, type: 2}
 --- !u!1 &200985836
 GameObject:
   m_ObjectHideFlags: 0
@@ -2590,6 +2660,7 @@ GameObject:
   - component: {fileID: 204351256}
   - component: {fileID: 204351255}
   - component: {fileID: 204351254}
+  - component: {fileID: 204351258}
   m_Layer: 5
   m_Name: Upgrade 2-2
   m_TagString: Untagged
@@ -2728,6 +2799,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 204351252}
   m_CullTransparentMesh: 1
+--- !u!114 &204351258
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 204351252}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7aac68dd4e2fbf74c8ebf36a2529b892, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sound: {fileID: 11400000, guid: ff3593864c8e1c24aa0be6223b973bad, type: 2}
 --- !u!1 &234066891
 GameObject:
   m_ObjectHideFlags: 0
@@ -3014,6 +3098,7 @@ GameObject:
   - component: {fileID: 261110012}
   - component: {fileID: 261110011}
   - component: {fileID: 261110010}
+  - component: {fileID: 261110013}
   m_Layer: 5
   m_Name: SwitchPathButton
   m_TagString: Untagged
@@ -3135,6 +3220,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 261110008}
   m_CullTransparentMesh: 1
+--- !u!114 &261110013
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 261110008}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7aac68dd4e2fbf74c8ebf36a2529b892, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sound: {fileID: 11400000, guid: ff3593864c8e1c24aa0be6223b973bad, type: 2}
 --- !u!1 &288155498
 GameObject:
   m_ObjectHideFlags: 0
@@ -4049,6 +4147,7 @@ GameObject:
   - component: {fileID: 337421975}
   - component: {fileID: 337421974}
   - component: {fileID: 337421977}
+  - component: {fileID: 337421978}
   m_Layer: 5
   m_Name: GhostsButton
   m_TagString: Untagged
@@ -4184,6 +4283,19 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   id: hub_ghosts_button
   worldSize: {x: 300, y: 150}
+--- !u!114 &337421978
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 337421972}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7aac68dd4e2fbf74c8ebf36a2529b892, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sound: {fileID: 11400000, guid: ff3593864c8e1c24aa0be6223b973bad, type: 2}
 --- !u!1 &346296706
 GameObject:
   m_ObjectHideFlags: 0
@@ -4333,6 +4445,7 @@ GameObject:
   - component: {fileID: 353624263}
   - component: {fileID: 353624262}
   - component: {fileID: 353624261}
+  - component: {fileID: 353624264}
   m_Layer: 5
   m_Name: SwitchPathButton
   m_TagString: Untagged
@@ -4454,6 +4567,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 353624259}
   m_CullTransparentMesh: 1
+--- !u!114 &353624264
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 353624259}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7aac68dd4e2fbf74c8ebf36a2529b892, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sound: {fileID: 11400000, guid: ff3593864c8e1c24aa0be6223b973bad, type: 2}
 --- !u!1 &355588291
 GameObject:
   m_ObjectHideFlags: 0
@@ -5203,6 +5329,7 @@ GameObject:
   - component: {fileID: 405403028}
   - component: {fileID: 405403027}
   - component: {fileID: 405403026}
+  - component: {fileID: 405403029}
   m_Layer: 5
   m_Name: SwitchPathButton
   m_TagString: Untagged
@@ -5324,6 +5451,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 405403024}
   m_CullTransparentMesh: 1
+--- !u!114 &405403029
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 405403024}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7aac68dd4e2fbf74c8ebf36a2529b892, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sound: {fileID: 11400000, guid: ff3593864c8e1c24aa0be6223b973bad, type: 2}
 --- !u!1 &408879180
 GameObject:
   m_ObjectHideFlags: 0
@@ -6097,6 +6237,7 @@ GameObject:
   - component: {fileID: 475634070}
   - component: {fileID: 475634069}
   - component: {fileID: 475634072}
+  - component: {fileID: 475634073}
   m_Layer: 5
   m_Name: LoadoutBackButton
   m_TagString: Untagged
@@ -6234,6 +6375,19 @@ MonoBehaviour:
   minLevelsCompleted: 1
   minEssence: 0
   delay: 0
+--- !u!114 &475634073
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 475634067}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7aac68dd4e2fbf74c8ebf36a2529b892, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sound: {fileID: 11400000, guid: ff3593864c8e1c24aa0be6223b973bad, type: 2}
 --- !u!1 &481316034
 GameObject:
   m_ObjectHideFlags: 0
@@ -6308,6 +6462,7 @@ GameObject:
   - component: {fileID: 481578637}
   - component: {fileID: 481578636}
   - component: {fileID: 481578635}
+  - component: {fileID: 481578638}
   m_Layer: 5
   m_Name: LeftArrowButton
   m_TagString: Untagged
@@ -6429,6 +6584,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 481578633}
   m_CullTransparentMesh: 1
+--- !u!114 &481578638
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 481578633}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7aac68dd4e2fbf74c8ebf36a2529b892, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sound: {fileID: 11400000, guid: ff3593864c8e1c24aa0be6223b973bad, type: 2}
 --- !u!1 &502707487
 GameObject:
   m_ObjectHideFlags: 0
@@ -6755,6 +6923,7 @@ GameObject:
   - component: {fileID: 538537717}
   - component: {fileID: 538537716}
   - component: {fileID: 538537715}
+  - component: {fileID: 538537719}
   m_Layer: 5
   m_Name: Upgrade 1-2
   m_TagString: Untagged
@@ -6893,6 +7062,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 538537713}
   m_CullTransparentMesh: 1
+--- !u!114 &538537719
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 538537713}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7aac68dd4e2fbf74c8ebf36a2529b892, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sound: {fileID: 11400000, guid: ff3593864c8e1c24aa0be6223b973bad, type: 2}
 --- !u!1 &549991613
 GameObject:
   m_ObjectHideFlags: 0
@@ -7364,6 +7546,7 @@ GameObject:
   - component: {fileID: 616348856}
   - component: {fileID: 616348855}
   - component: {fileID: 616348854}
+  - component: {fileID: 616348857}
   m_Layer: 5
   m_Name: WorldSelectBackButton
   m_TagString: Untagged
@@ -7485,6 +7668,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 616348852}
   m_CullTransparentMesh: 1
+--- !u!114 &616348857
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 616348852}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7aac68dd4e2fbf74c8ebf36a2529b892, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sound: {fileID: 11400000, guid: ff3593864c8e1c24aa0be6223b973bad, type: 2}
 --- !u!1 &627414386
 GameObject:
   m_ObjectHideFlags: 0
@@ -7729,6 +7925,7 @@ GameObject:
   m_Component:
   - component: {fileID: 730934120}
   - component: {fileID: 730934121}
+  - component: {fileID: 730934122}
   m_Layer: 5
   m_Name: FilledSlotObject
   m_TagString: Untagged
@@ -7814,6 +8011,19 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+--- !u!114 &730934122
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 730934119}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7aac68dd4e2fbf74c8ebf36a2529b892, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sound: {fileID: 11400000, guid: ff3593864c8e1c24aa0be6223b973bad, type: 2}
 --- !u!1 &786240612
 GameObject:
   m_ObjectHideFlags: 0
@@ -8143,6 +8353,7 @@ GameObject:
   - component: {fileID: 805186367}
   - component: {fileID: 805186366}
   - component: {fileID: 805186365}
+  - component: {fileID: 805186368}
   m_Layer: 5
   m_Name: RightArrowButton
   m_TagString: Untagged
@@ -8264,6 +8475,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 805186363}
   m_CullTransparentMesh: 1
+--- !u!114 &805186368
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 805186363}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7aac68dd4e2fbf74c8ebf36a2529b892, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sound: {fileID: 11400000, guid: ff3593864c8e1c24aa0be6223b973bad, type: 2}
 --- !u!1 &817422243
 GameObject:
   m_ObjectHideFlags: 0
@@ -8414,6 +8638,7 @@ GameObject:
   - component: {fileID: 828468064}
   - component: {fileID: 828468063}
   - component: {fileID: 828468062}
+  - component: {fileID: 828468066}
   m_Layer: 5
   m_Name: Upgrade 1-2
   m_TagString: Untagged
@@ -8552,6 +8777,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 828468060}
   m_CullTransparentMesh: 1
+--- !u!114 &828468066
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 828468060}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7aac68dd4e2fbf74c8ebf36a2529b892, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sound: {fileID: 11400000, guid: ff3593864c8e1c24aa0be6223b973bad, type: 2}
 --- !u!1 &831165221
 GameObject:
   m_ObjectHideFlags: 0
@@ -8831,6 +9069,7 @@ GameObject:
   - component: {fileID: 882227350}
   - component: {fileID: 882227349}
   - component: {fileID: 882227348}
+  - component: {fileID: 882227351}
   m_Layer: 5
   m_Name: MainMenuButton
   m_TagString: Untagged
@@ -8952,6 +9191,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 882227346}
   m_CullTransparentMesh: 1
+--- !u!114 &882227351
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 882227346}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7aac68dd4e2fbf74c8ebf36a2529b892, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sound: {fileID: 11400000, guid: ff3593864c8e1c24aa0be6223b973bad, type: 2}
 --- !u!1 &893647453
 GameObject:
   m_ObjectHideFlags: 0
@@ -9102,6 +9354,7 @@ GameObject:
   - component: {fileID: 903385537}
   - component: {fileID: 903385536}
   - component: {fileID: 903385535}
+  - component: {fileID: 903385539}
   m_Layer: 5
   m_Name: Upgrade 2-3
   m_TagString: Untagged
@@ -9240,6 +9493,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 903385533}
   m_CullTransparentMesh: 1
+--- !u!114 &903385539
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 903385533}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7aac68dd4e2fbf74c8ebf36a2529b892, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sound: {fileID: 11400000, guid: ff3593864c8e1c24aa0be6223b973bad, type: 2}
 --- !u!1 &914448876
 GameObject:
   m_ObjectHideFlags: 0
@@ -9389,6 +9655,7 @@ GameObject:
   - component: {fileID: 953173873}
   - component: {fileID: 953173872}
   - component: {fileID: 953173871}
+  - component: {fileID: 953173874}
   m_Layer: 5
   m_Name: GhostsBackButton
   m_TagString: Untagged
@@ -9510,6 +9777,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 953173869}
   m_CullTransparentMesh: 1
+--- !u!114 &953173874
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 953173869}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7aac68dd4e2fbf74c8ebf36a2529b892, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sound: {fileID: 11400000, guid: ff3593864c8e1c24aa0be6223b973bad, type: 2}
 --- !u!1 &960174942
 GameObject:
   m_ObjectHideFlags: 0
@@ -9720,6 +10000,7 @@ GameObject:
   - component: {fileID: 980476637}
   - component: {fileID: 980476636}
   - component: {fileID: 980476639}
+  - component: {fileID: 980476640}
   m_Layer: 5
   m_Name: SwitchPathButton
   m_TagString: Untagged
@@ -9855,6 +10136,19 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   id: path_select_button
   worldSize: {x: 120, y: 80}
+--- !u!114 &980476640
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 980476634}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7aac68dd4e2fbf74c8ebf36a2529b892, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sound: {fileID: 11400000, guid: ff3593864c8e1c24aa0be6223b973bad, type: 2}
 --- !u!1 &983018205
 GameObject:
   m_ObjectHideFlags: 0
@@ -10386,6 +10680,7 @@ GameObject:
   - component: {fileID: 1023181212}
   - component: {fileID: 1023181211}
   - component: {fileID: 1023181210}
+  - component: {fileID: 1023181213}
   m_Layer: 5
   m_Name: CloseButton
   m_TagString: Untagged
@@ -10507,6 +10802,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1023181208}
   m_CullTransparentMesh: 1
+--- !u!114 &1023181213
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1023181208}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7aac68dd4e2fbf74c8ebf36a2529b892, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sound: {fileID: 11400000, guid: ff3593864c8e1c24aa0be6223b973bad, type: 2}
 --- !u!1 &1035129437
 GameObject:
   m_ObjectHideFlags: 0
@@ -10519,6 +10827,7 @@ GameObject:
   - component: {fileID: 1035129441}
   - component: {fileID: 1035129440}
   - component: {fileID: 1035129439}
+  - component: {fileID: 1035129442}
   m_Layer: 5
   m_Name: ConfirmLevelButton
   m_TagString: Untagged
@@ -10640,6 +10949,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1035129437}
   m_CullTransparentMesh: 1
+--- !u!114 &1035129442
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1035129437}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7aac68dd4e2fbf74c8ebf36a2529b892, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sound: {fileID: 11400000, guid: ff3593864c8e1c24aa0be6223b973bad, type: 2}
 --- !u!1 &1035922561
 GameObject:
   m_ObjectHideFlags: 0
@@ -11064,6 +11386,7 @@ GameObject:
   - component: {fileID: 1058313120}
   - component: {fileID: 1058313119}
   - component: {fileID: 1058313118}
+  - component: {fileID: 1058313122}
   m_Layer: 5
   m_Name: Upgrade 1-3
   m_TagString: Untagged
@@ -11202,6 +11525,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1058313116}
   m_CullTransparentMesh: 1
+--- !u!114 &1058313122
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1058313116}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7aac68dd4e2fbf74c8ebf36a2529b892, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sound: {fileID: 11400000, guid: ff3593864c8e1c24aa0be6223b973bad, type: 2}
 --- !u!1 &1081020282
 GameObject:
   m_ObjectHideFlags: 0
@@ -11215,6 +11551,7 @@ GameObject:
   - component: {fileID: 1081020286}
   - component: {fileID: 1081020285}
   - component: {fileID: 1081020284}
+  - component: {fileID: 1081020288}
   m_Layer: 5
   m_Name: Tier3Button
   m_TagString: Untagged
@@ -11353,6 +11690,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1081020282}
   m_CullTransparentMesh: 1
+--- !u!114 &1081020288
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1081020282}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7aac68dd4e2fbf74c8ebf36a2529b892, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sound: {fileID: 11400000, guid: ff3593864c8e1c24aa0be6223b973bad, type: 2}
 --- !u!1 &1081168904
 GameObject:
   m_ObjectHideFlags: 0
@@ -11366,6 +11716,7 @@ GameObject:
   - component: {fileID: 1081168908}
   - component: {fileID: 1081168907}
   - component: {fileID: 1081168906}
+  - component: {fileID: 1081168910}
   m_Layer: 5
   m_Name: Upgrade 2-3
   m_TagString: Untagged
@@ -11504,6 +11855,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1081168904}
   m_CullTransparentMesh: 1
+--- !u!114 &1081168910
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1081168904}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7aac68dd4e2fbf74c8ebf36a2529b892, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sound: {fileID: 11400000, guid: ff3593864c8e1c24aa0be6223b973bad, type: 2}
 --- !u!1 &1095955623
 GameObject:
   m_ObjectHideFlags: 0
@@ -12058,6 +12422,7 @@ GameObject:
   - component: {fileID: 1170733332}
   - component: {fileID: 1170733331}
   - component: {fileID: 1170733330}
+  - component: {fileID: 1170733334}
   m_Layer: 5
   m_Name: Tier1Button
   m_TagString: Untagged
@@ -12196,6 +12561,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1170733328}
   m_CullTransparentMesh: 1
+--- !u!114 &1170733334
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1170733328}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7aac68dd4e2fbf74c8ebf36a2529b892, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sound: {fileID: 11400000, guid: ff3593864c8e1c24aa0be6223b973bad, type: 2}
 --- !u!1 &1172206864
 GameObject:
   m_ObjectHideFlags: 0
@@ -13122,6 +13500,7 @@ GameObject:
   - component: {fileID: 1236605450}
   - component: {fileID: 1236605449}
   - component: {fileID: 1236605448}
+  - component: {fileID: 1236605452}
   m_Layer: 5
   m_Name: Upgrade 1-3
   m_TagString: Untagged
@@ -13260,6 +13639,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1236605446}
   m_CullTransparentMesh: 1
+--- !u!114 &1236605452
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1236605446}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7aac68dd4e2fbf74c8ebf36a2529b892, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sound: {fileID: 11400000, guid: ff3593864c8e1c24aa0be6223b973bad, type: 2}
 --- !u!1 &1237417506
 GameObject:
   m_ObjectHideFlags: 0
@@ -13477,6 +13869,7 @@ GameObject:
   - component: {fileID: 1253369994}
   - component: {fileID: 1253369993}
   - component: {fileID: 1253369992}
+  - component: {fileID: 1253369996}
   m_Layer: 5
   m_Name: Upgrade 1-1
   m_TagString: Untagged
@@ -13615,6 +14008,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1253369990}
   m_CullTransparentMesh: 1
+--- !u!114 &1253369996
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1253369990}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7aac68dd4e2fbf74c8ebf36a2529b892, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sound: {fileID: 11400000, guid: ff3593864c8e1c24aa0be6223b973bad, type: 2}
 --- !u!1 &1261222315
 GameObject:
   m_ObjectHideFlags: 0
@@ -14077,6 +14483,7 @@ GameObject:
   - component: {fileID: 1359369891}
   - component: {fileID: 1359369890}
   - component: {fileID: 1359369889}
+  - component: {fileID: 1359369893}
   m_Layer: 5
   m_Name: Tier3Button
   m_TagString: Untagged
@@ -14215,6 +14622,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1359369887}
   m_CullTransparentMesh: 1
+--- !u!114 &1359369893
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1359369887}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7aac68dd4e2fbf74c8ebf36a2529b892, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sound: {fileID: 11400000, guid: ff3593864c8e1c24aa0be6223b973bad, type: 2}
 --- !u!1 &1361516877
 GameObject:
   m_ObjectHideFlags: 0
@@ -14538,6 +14958,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1364555123}
   - component: {fileID: 1364555124}
+  - component: {fileID: 1364555125}
   m_Layer: 5
   m_Name: FilledSlotObject
   m_TagString: Untagged
@@ -14623,6 +15044,19 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+--- !u!114 &1364555125
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1364555122}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7aac68dd4e2fbf74c8ebf36a2529b892, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sound: {fileID: 11400000, guid: ff3593864c8e1c24aa0be6223b973bad, type: 2}
 --- !u!1 &1379463629
 GameObject:
   m_ObjectHideFlags: 0
@@ -14636,6 +15070,7 @@ GameObject:
   - component: {fileID: 1379463633}
   - component: {fileID: 1379463632}
   - component: {fileID: 1379463631}
+  - component: {fileID: 1379463635}
   m_Layer: 5
   m_Name: Tier2Button
   m_TagString: Untagged
@@ -14774,6 +15209,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1379463629}
   m_CullTransparentMesh: 1
+--- !u!114 &1379463635
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1379463629}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7aac68dd4e2fbf74c8ebf36a2529b892, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sound: {fileID: 11400000, guid: ff3593864c8e1c24aa0be6223b973bad, type: 2}
 --- !u!1 &1392815983
 GameObject:
   m_ObjectHideFlags: 0
@@ -14787,6 +15235,7 @@ GameObject:
   - component: {fileID: 1392815986}
   - component: {fileID: 1392815985}
   - component: {fileID: 1392815988}
+  - component: {fileID: 1392815989}
   m_Layer: 5
   m_Name: Upgrade 2-2
   m_TagString: Untagged
@@ -14925,6 +15374,19 @@ MonoBehaviour:
   availableColor: {r: 1, g: 1, b: 1, a: 1}
   unavailableColor: {r: 0.5, g: 0.5, b: 0.5, a: 1}
   inactivePathColor: {r: 1, g: 1, b: 1, a: 0.3}
+--- !u!114 &1392815989
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1392815983}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7aac68dd4e2fbf74c8ebf36a2529b892, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sound: {fileID: 11400000, guid: ff3593864c8e1c24aa0be6223b973bad, type: 2}
 --- !u!1 &1414318071
 GameObject:
   m_ObjectHideFlags: 0
@@ -15378,6 +15840,7 @@ GameObject:
   - component: {fileID: 1435927984}
   - component: {fileID: 1435927983}
   - component: {fileID: 1435927986}
+  - component: {fileID: 1435927987}
   m_Layer: 5
   m_Name: Upgrade 1-2
   m_TagString: Untagged
@@ -15516,6 +15979,19 @@ MonoBehaviour:
   availableColor: {r: 1, g: 1, b: 1, a: 1}
   unavailableColor: {r: 0.5, g: 0.5, b: 0.5, a: 1}
   inactivePathColor: {r: 1, g: 1, b: 1, a: 0.3}
+--- !u!114 &1435927987
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1435927981}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7aac68dd4e2fbf74c8ebf36a2529b892, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sound: {fileID: 11400000, guid: ff3593864c8e1c24aa0be6223b973bad, type: 2}
 --- !u!1 &1444341763
 GameObject:
   m_ObjectHideFlags: 0
@@ -15728,6 +16204,7 @@ GameObject:
   - component: {fileID: 1488267263}
   - component: {fileID: 1488267262}
   - component: {fileID: 1488267261}
+  - component: {fileID: 1488267265}
   m_Layer: 5
   m_Name: Upgrade 1-1
   m_TagString: Untagged
@@ -15866,6 +16343,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1488267259}
   m_CullTransparentMesh: 1
+--- !u!114 &1488267265
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1488267259}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7aac68dd4e2fbf74c8ebf36a2529b892, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sound: {fileID: 11400000, guid: ff3593864c8e1c24aa0be6223b973bad, type: 2}
 --- !u!1 &1492061045
 GameObject:
   m_ObjectHideFlags: 0
@@ -15916,6 +16406,7 @@ GameObject:
   - component: {fileID: 1516595817}
   - component: {fileID: 1516595816}
   - component: {fileID: 1516595815}
+  - component: {fileID: 1516595819}
   m_Layer: 5
   m_Name: Upgrade 1-1
   m_TagString: Untagged
@@ -16054,6 +16545,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1516595813}
   m_CullTransparentMesh: 1
+--- !u!114 &1516595819
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1516595813}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7aac68dd4e2fbf74c8ebf36a2529b892, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sound: {fileID: 11400000, guid: ff3593864c8e1c24aa0be6223b973bad, type: 2}
 --- !u!1 &1531613984
 GameObject:
   m_ObjectHideFlags: 0
@@ -16142,6 +16646,7 @@ GameObject:
   - component: {fileID: 1543316236}
   - component: {fileID: 1543316235}
   - component: {fileID: 1543316234}
+  - component: {fileID: 1543316238}
   m_Layer: 5
   m_Name: Upgrade 1-2
   m_TagString: Untagged
@@ -16280,6 +16785,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1543316232}
   m_CullTransparentMesh: 1
+--- !u!114 &1543316238
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1543316232}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7aac68dd4e2fbf74c8ebf36a2529b892, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sound: {fileID: 11400000, guid: ff3593864c8e1c24aa0be6223b973bad, type: 2}
 --- !u!1 &1548397562
 GameObject:
   m_ObjectHideFlags: 0
@@ -16293,6 +16811,7 @@ GameObject:
   - component: {fileID: 1548397565}
   - component: {fileID: 1548397564}
   - component: {fileID: 1548397567}
+  - component: {fileID: 1548397568}
   m_Layer: 5
   m_Name: Upgrade 1-1
   m_TagString: Untagged
@@ -16431,6 +16950,19 @@ MonoBehaviour:
   availableColor: {r: 1, g: 1, b: 1, a: 1}
   unavailableColor: {r: 0.5, g: 0.5, b: 0.5, a: 1}
   inactivePathColor: {r: 1, g: 1, b: 1, a: 0.3}
+--- !u!114 &1548397568
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1548397562}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7aac68dd4e2fbf74c8ebf36a2529b892, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sound: {fileID: 11400000, guid: ff3593864c8e1c24aa0be6223b973bad, type: 2}
 --- !u!1 &1565312400
 GameObject:
   m_ObjectHideFlags: 0
@@ -16857,6 +17389,7 @@ GameObject:
   - component: {fileID: 1610164664}
   - component: {fileID: 1610164663}
   - component: {fileID: 1610164662}
+  - component: {fileID: 1610164666}
   m_Layer: 5
   m_Name: Upgrade 1-3
   m_TagString: Untagged
@@ -16995,6 +17528,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1610164660}
   m_CullTransparentMesh: 1
+--- !u!114 &1610164666
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1610164660}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7aac68dd4e2fbf74c8ebf36a2529b892, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sound: {fileID: 11400000, guid: ff3593864c8e1c24aa0be6223b973bad, type: 2}
 --- !u!1 &1619434948
 GameObject:
   m_ObjectHideFlags: 0
@@ -17070,6 +17616,7 @@ GameObject:
   - component: {fileID: 1620093270}
   - component: {fileID: 1620093269}
   - component: {fileID: 1620093272}
+  - component: {fileID: 1620093273}
   m_Layer: 5
   m_Name: Upgrade 2-3
   m_TagString: Untagged
@@ -17208,6 +17755,19 @@ MonoBehaviour:
   availableColor: {r: 1, g: 1, b: 1, a: 1}
   unavailableColor: {r: 0.5, g: 0.5, b: 0.5, a: 1}
   inactivePathColor: {r: 1, g: 1, b: 1, a: 0.3}
+--- !u!114 &1620093273
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1620093267}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7aac68dd4e2fbf74c8ebf36a2529b892, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sound: {fileID: 11400000, guid: ff3593864c8e1c24aa0be6223b973bad, type: 2}
 --- !u!1 &1628679595
 GameObject:
   m_ObjectHideFlags: 0
@@ -17221,6 +17781,7 @@ GameObject:
   - component: {fileID: 1628679598}
   - component: {fileID: 1628679597}
   - component: {fileID: 1628679600}
+  - component: {fileID: 1628679601}
   m_Layer: 5
   m_Name: Upgrade 1-3
   m_TagString: Untagged
@@ -17359,6 +17920,19 @@ MonoBehaviour:
   availableColor: {r: 1, g: 1, b: 1, a: 1}
   unavailableColor: {r: 0.5, g: 0.5, b: 0.5, a: 1}
   inactivePathColor: {r: 1, g: 1, b: 1, a: 0.3}
+--- !u!114 &1628679601
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1628679595}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7aac68dd4e2fbf74c8ebf36a2529b892, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sound: {fileID: 11400000, guid: ff3593864c8e1c24aa0be6223b973bad, type: 2}
 --- !u!1 &1639759087
 GameObject:
   m_ObjectHideFlags: 0
@@ -17506,6 +18080,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1651946052}
   - component: {fileID: 1651946053}
+  - component: {fileID: 1651946054}
   m_Layer: 5
   m_Name: FilledSlotObject
   m_TagString: Untagged
@@ -17591,6 +18166,19 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+--- !u!114 &1651946054
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1651946051}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7aac68dd4e2fbf74c8ebf36a2529b892, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sound: {fileID: 11400000, guid: ff3593864c8e1c24aa0be6223b973bad, type: 2}
 --- !u!1 &1652915334
 GameObject:
   m_ObjectHideFlags: 0
@@ -17779,6 +18367,7 @@ GameObject:
   - component: {fileID: 1666132093}
   - component: {fileID: 1666132092}
   - component: {fileID: 1666132091}
+  - component: {fileID: 1666132095}
   m_Layer: 5
   m_Name: Upgrade 2-1
   m_TagString: Untagged
@@ -17917,6 +18506,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1666132089}
   m_CullTransparentMesh: 1
+--- !u!114 &1666132095
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1666132089}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7aac68dd4e2fbf74c8ebf36a2529b892, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sound: {fileID: 11400000, guid: ff3593864c8e1c24aa0be6223b973bad, type: 2}
 --- !u!1 &1669705008
 GameObject:
   m_ObjectHideFlags: 0
@@ -19003,6 +19605,7 @@ GameObject:
   - component: {fileID: 1792207980}
   - component: {fileID: 1792207979}
   - component: {fileID: 1792207978}
+  - component: {fileID: 1792207981}
   m_Layer: 5
   m_Name: PaintingButton
   m_TagString: Untagged
@@ -19125,6 +19728,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1792207976}
   m_CullTransparentMesh: 1
+--- !u!114 &1792207981
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1792207976}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7aac68dd4e2fbf74c8ebf36a2529b892, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sound: {fileID: 11400000, guid: ff3593864c8e1c24aa0be6223b973bad, type: 2}
 --- !u!1 &1796420952
 GameObject:
   m_ObjectHideFlags: 0
@@ -19196,6 +19812,7 @@ GameObject:
   - component: {fileID: 1821091051}
   - component: {fileID: 1821091050}
   - component: {fileID: 1821091049}
+  - component: {fileID: 1821091052}
   m_Layer: 5
   m_Name: EnterLevelButton
   m_TagString: Untagged
@@ -19317,6 +19934,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1821091047}
   m_CullTransparentMesh: 1
+--- !u!114 &1821091052
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1821091047}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7aac68dd4e2fbf74c8ebf36a2529b892, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sound: {fileID: 11400000, guid: ff3593864c8e1c24aa0be6223b973bad, type: 2}
 --- !u!1 &1821381209
 GameObject:
   m_ObjectHideFlags: 0
@@ -19714,6 +20344,7 @@ GameObject:
   - component: {fileID: 1844035183}
   - component: {fileID: 1844035182}
   - component: {fileID: 1844035181}
+  - component: {fileID: 1844035185}
   m_Layer: 5
   m_Name: Upgrade 2-1
   m_TagString: Untagged
@@ -19852,6 +20483,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1844035179}
   m_CullTransparentMesh: 1
+--- !u!114 &1844035185
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1844035179}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7aac68dd4e2fbf74c8ebf36a2529b892, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sound: {fileID: 11400000, guid: ff3593864c8e1c24aa0be6223b973bad, type: 2}
 --- !u!1 &1850031924
 GameObject:
   m_ObjectHideFlags: 0
@@ -19865,6 +20509,7 @@ GameObject:
   - component: {fileID: 1850031928}
   - component: {fileID: 1850031927}
   - component: {fileID: 1850031926}
+  - component: {fileID: 1850031930}
   m_Layer: 5
   m_Name: Tier1Button
   m_TagString: Untagged
@@ -20003,6 +20648,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1850031924}
   m_CullTransparentMesh: 1
+--- !u!114 &1850031930
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1850031924}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7aac68dd4e2fbf74c8ebf36a2529b892, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sound: {fileID: 11400000, guid: ff3593864c8e1c24aa0be6223b973bad, type: 2}
 --- !u!1 &1852257102
 GameObject:
   m_ObjectHideFlags: 0
@@ -20345,6 +21003,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1869671836}
   - component: {fileID: 1869671837}
+  - component: {fileID: 1869671838}
   m_Layer: 5
   m_Name: FilledSlotObject
   m_TagString: Untagged
@@ -20430,6 +21089,19 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+--- !u!114 &1869671838
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1869671835}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7aac68dd4e2fbf74c8ebf36a2529b892, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sound: {fileID: 11400000, guid: ff3593864c8e1c24aa0be6223b973bad, type: 2}
 --- !u!1 &1875407008
 GameObject:
   m_ObjectHideFlags: 0
@@ -20752,6 +21424,7 @@ GameObject:
   - component: {fileID: 1953822940}
   - component: {fileID: 1953822939}
   - component: {fileID: 1953822938}
+  - component: {fileID: 1953822942}
   m_Layer: 5
   m_Name: Upgrade 2-1
   m_TagString: Untagged
@@ -20890,6 +21563,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1953822936}
   m_CullTransparentMesh: 1
+--- !u!114 &1953822942
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1953822936}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7aac68dd4e2fbf74c8ebf36a2529b892, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sound: {fileID: 11400000, guid: ff3593864c8e1c24aa0be6223b973bad, type: 2}
 --- !u!1 &1966392168
 GameObject:
   m_ObjectHideFlags: 0
@@ -22489,6 +23175,7 @@ GameObject:
   - component: {fileID: 2111891496}
   - component: {fileID: 2111891495}
   - component: {fileID: 2111891498}
+  - component: {fileID: 2111891499}
   m_Layer: 5
   m_Name: Upgrade 2-1
   m_TagString: Untagged
@@ -22627,6 +23314,19 @@ MonoBehaviour:
   availableColor: {r: 1, g: 1, b: 1, a: 1}
   unavailableColor: {r: 0.5, g: 0.5, b: 0.5, a: 1}
   inactivePathColor: {r: 1, g: 1, b: 1, a: 0.3}
+--- !u!114 &2111891499
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2111891493}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7aac68dd4e2fbf74c8ebf36a2529b892, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sound: {fileID: 11400000, guid: ff3593864c8e1c24aa0be6223b973bad, type: 2}
 --- !u!1 &2129351201
 GameObject:
   m_ObjectHideFlags: 0
@@ -22777,6 +23477,7 @@ GameObject:
   - component: {fileID: 2129352034}
   - component: {fileID: 2129352033}
   - component: {fileID: 2129352032}
+  - component: {fileID: 2129352036}
   m_Layer: 5
   m_Name: Upgrade 2-2
   m_TagString: Untagged
@@ -22915,6 +23616,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2129352030}
   m_CullTransparentMesh: 1
+--- !u!114 &2129352036
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2129352030}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7aac68dd4e2fbf74c8ebf36a2529b892, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sound: {fileID: 11400000, guid: ff3593864c8e1c24aa0be6223b973bad, type: 2}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

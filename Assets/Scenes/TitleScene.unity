@@ -5614,6 +5614,7 @@ GameObject:
   - component: {fileID: 153239147}
   - component: {fileID: 153239146}
   - component: {fileID: 153239145}
+  - component: {fileID: 153239148}
   m_Layer: 5
   m_Name: InfoButton
   m_TagString: Untagged
@@ -5747,6 +5748,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 153239143}
   m_CullTransparentMesh: 1
+--- !u!114 &153239148
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 153239143}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7aac68dd4e2fbf74c8ebf36a2529b892, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sound: {fileID: 11400000, guid: ff3593864c8e1c24aa0be6223b973bad, type: 2}
 --- !u!1 &165560694
 GameObject:
   m_ObjectHideFlags: 0
@@ -5907,6 +5921,7 @@ GameObject:
   - component: {fileID: 194849858}
   - component: {fileID: 194849857}
   - component: {fileID: 194849856}
+  - component: {fileID: 194849859}
   m_Layer: 5
   m_Name: InfoBackButton
   m_TagString: Untagged
@@ -6040,6 +6055,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 194849854}
   m_CullTransparentMesh: 1
+--- !u!114 &194849859
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 194849854}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7aac68dd4e2fbf74c8ebf36a2529b892, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sound: {fileID: 11400000, guid: ff3593864c8e1c24aa0be6223b973bad, type: 2}
 --- !u!1 &195564252
 GameObject:
   m_ObjectHideFlags: 0
@@ -8739,8 +8767,16 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 795367173302001875, guid: a97141ded0411214e881527929cac575, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1332816775}
   m_SourcePrefab: {fileID: 100100000, guid: a97141ded0411214e881527929cac575, type: 3}
+--- !u!1 &583584390 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 795367173302001875, guid: a97141ded0411214e881527929cac575, type: 3}
+  m_PrefabInstance: {fileID: 583584389}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &591329473
 GameObject:
   m_ObjectHideFlags: 0
@@ -8874,6 +8910,7 @@ GameObject:
   - component: {fileID: 603563262}
   - component: {fileID: 603563261}
   - component: {fileID: 603563260}
+  - component: {fileID: 603563263}
   m_Layer: 5
   m_Name: DeleteSaveButton
   m_TagString: Untagged
@@ -8995,6 +9032,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 603563258}
   m_CullTransparentMesh: 1
+--- !u!114 &603563263
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 603563258}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7aac68dd4e2fbf74c8ebf36a2529b892, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sound: {fileID: 11400000, guid: ff3593864c8e1c24aa0be6223b973bad, type: 2}
 --- !u!1 &612639322
 GameObject:
   m_ObjectHideFlags: 0
@@ -10433,6 +10483,7 @@ GameObject:
   - component: {fileID: 843906176}
   - component: {fileID: 843906175}
   - component: {fileID: 843906174}
+  - component: {fileID: 843906177}
   m_Layer: 5
   m_Name: SaveSlotBackButton
   m_TagString: Untagged
@@ -10566,6 +10617,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 843906172}
   m_CullTransparentMesh: 1
+--- !u!114 &843906177
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 843906172}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7aac68dd4e2fbf74c8ebf36a2529b892, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sound: {fileID: 11400000, guid: ff3593864c8e1c24aa0be6223b973bad, type: 2}
 --- !u!1 &847127400
 GameObject:
   m_ObjectHideFlags: 0
@@ -11145,6 +11209,7 @@ GameObject:
   - component: {fileID: 878821109}
   - component: {fileID: 878821108}
   - component: {fileID: 878821107}
+  - component: {fileID: 878821111}
   m_Layer: 5
   m_Name: SaveSlot3
   m_TagString: Untagged
@@ -11266,6 +11331,19 @@ RectTransform:
   m_AnchoredPosition: {x: 350, y: -110}
   m_SizeDelta: {x: 150, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &878821111
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 878821105}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7aac68dd4e2fbf74c8ebf36a2529b892, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sound: {fileID: 11400000, guid: ff3593864c8e1c24aa0be6223b973bad, type: 2}
 --- !u!1 &892250164
 GameObject:
   m_ObjectHideFlags: 0
@@ -11641,6 +11719,7 @@ GameObject:
   - component: {fileID: 975030779}
   - component: {fileID: 975030778}
   - component: {fileID: 975030777}
+  - component: {fileID: 975030780}
   m_Layer: 5
   m_Name: ConfirmDeleteButton
   m_TagString: Untagged
@@ -11762,6 +11841,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 975030775}
   m_CullTransparentMesh: 1
+--- !u!114 &975030780
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 975030775}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7aac68dd4e2fbf74c8ebf36a2529b892, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sound: {fileID: 11400000, guid: ff3593864c8e1c24aa0be6223b973bad, type: 2}
 --- !u!1 &976334561
 GameObject:
   m_ObjectHideFlags: 0
@@ -12320,6 +12412,7 @@ GameObject:
   - component: {fileID: 1148748087}
   - component: {fileID: 1148748086}
   - component: {fileID: 1148748085}
+  - component: {fileID: 1148748088}
   m_Layer: 5
   m_Name: StartButton
   m_TagString: Untagged
@@ -12453,6 +12546,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1148748083}
   m_CullTransparentMesh: 1
+--- !u!114 &1148748088
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1148748083}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7aac68dd4e2fbf74c8ebf36a2529b892, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sound: {fileID: 11400000, guid: ff3593864c8e1c24aa0be6223b973bad, type: 2}
 --- !u!1 &1149065273
 GameObject:
   m_ObjectHideFlags: 0
@@ -13705,6 +13811,19 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 637984251358981356, guid: a97141ded0411214e881527929cac575, type: 3}
   m_PrefabInstance: {fileID: 583584389}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1332816775
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 583584390}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7aac68dd4e2fbf74c8ebf36a2529b892, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sound: {fileID: 0}
 --- !u!1 &1342471269
 GameObject:
   m_ObjectHideFlags: 0
@@ -14498,6 +14617,7 @@ GameObject:
   - component: {fileID: 1514045679}
   - component: {fileID: 1514045678}
   - component: {fileID: 1514045677}
+  - component: {fileID: 1514045681}
   m_Layer: 5
   m_Name: SaveSlot1
   m_TagString: Untagged
@@ -14619,6 +14739,19 @@ RectTransform:
   m_AnchoredPosition: {x: -350, y: -110}
   m_SizeDelta: {x: 150, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1514045681
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1514045675}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7aac68dd4e2fbf74c8ebf36a2529b892, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sound: {fileID: 11400000, guid: ff3593864c8e1c24aa0be6223b973bad, type: 2}
 --- !u!1 &1545127712
 GameObject:
   m_ObjectHideFlags: 0
@@ -16769,6 +16902,7 @@ GameObject:
   - component: {fileID: 1772768270}
   - component: {fileID: 1772768269}
   - component: {fileID: 1772768268}
+  - component: {fileID: 1772768271}
   m_Layer: 5
   m_Name: CancelDeleteButton
   m_TagString: Untagged
@@ -16890,6 +17024,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1772768266}
   m_CullTransparentMesh: 1
+--- !u!114 &1772768271
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1772768266}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7aac68dd4e2fbf74c8ebf36a2529b892, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sound: {fileID: 11400000, guid: ff3593864c8e1c24aa0be6223b973bad, type: 2}
 --- !u!1 &1806372919
 GameObject:
   m_ObjectHideFlags: 0
@@ -17629,6 +17776,7 @@ GameObject:
   - component: {fileID: 1969427323}
   - component: {fileID: 1969427322}
   - component: {fileID: 1969427321}
+  - component: {fileID: 1969427324}
   m_Layer: 5
   m_Name: SelectSlotButton
   m_TagString: Untagged
@@ -17750,6 +17898,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1969427319}
   m_CullTransparentMesh: 1
+--- !u!114 &1969427324
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1969427319}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7aac68dd4e2fbf74c8ebf36a2529b892, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sound: {fileID: 11400000, guid: ff3593864c8e1c24aa0be6223b973bad, type: 2}
 --- !u!1 &1984360215
 GameObject:
   m_ObjectHideFlags: 0
@@ -18094,6 +18255,7 @@ GameObject:
   - component: {fileID: 2019865291}
   - component: {fileID: 2019865290}
   - component: {fileID: 2019865289}
+  - component: {fileID: 2019865293}
   m_Layer: 5
   m_Name: SaveSlot2
   m_TagString: Untagged
@@ -18215,6 +18377,19 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: -110}
   m_SizeDelta: {x: 150, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &2019865293
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2019865287}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7aac68dd4e2fbf74c8ebf36a2529b892, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sound: {fileID: 11400000, guid: ff3593864c8e1c24aa0be6223b973bad, type: 2}
 --- !u!1 &2039808859
 GameObject:
   m_ObjectHideFlags: 0
