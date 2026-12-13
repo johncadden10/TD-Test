@@ -66,6 +66,7 @@ public class VengefulSoul : MonoBehaviour
                     h.TakeDamage(new DamageInfo(damage, settings.damageType, gameObject));
 
             SpawnEffect(explosionEffectPrefab, settings.splashRadius * 2f / explosionBaseDiameter);
+            AudioManager.Play("VengefulHit");
         }
         else
         {
@@ -73,6 +74,7 @@ public class VengefulSoul : MonoBehaviour
             if (h != null) h.TakeDamage(new DamageInfo(damage, settings.damageType, gameObject));
 
             SpawnEffect(hitEffectPrefab, 1f);
+            AudioManager.Play("VengefulHit");
         }
 
         Destroy(gameObject);

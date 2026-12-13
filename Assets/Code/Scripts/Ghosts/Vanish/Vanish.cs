@@ -28,6 +28,8 @@ public class Vanish : Ghost
         float start = -SpreadAngle / 2f;
         float turn = (ShotCount > 1 || CloudsReseek) ? multiTurnRate * TurnRateMultiplier : 0f; // a single cloud tracks perfectly, as before
 
+        AudioManager.Play("VanishShoot");
+
         for (int i = 0; i < ShotCount; i++)
         {
             Vector2 dir = Rotate(baseDir, start + step * i);

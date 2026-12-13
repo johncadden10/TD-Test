@@ -58,6 +58,8 @@ public class Soul : MonoBehaviour
         vy = hopVelocity;
         float dir = Random.value < 0.5f ? -1f : 1f;
         vx = dir * Random.Range(horizontalSpeedRange.x, horizontalSpeedRange.y);
+
+        AudioManager.Play("SoulSpawn");
     }
 
     private void OnEnable()  { all.Add(this); }
@@ -145,6 +147,8 @@ public class Soul : MonoBehaviour
         if (finished) return;
         finished = true;
 
+        AudioManager.Play("SoulCollect");
+
         all.Remove(this); // no more clicks, magnets or Reaper pulls
 
         foreach (Collider2D c in GetComponentsInChildren<Collider2D>())
@@ -225,6 +229,8 @@ public class Soul : MonoBehaviour
         {
             GameObject obj = Instantiate(vengeful.prefab, transform.position, Quaternion.identity);
             obj.GetComponent<VengefulSoul>().Init(vengeful);
+
+            AudioManager.Play("VengefulSoul");
         }
         Destroy(gameObject);
     }

@@ -35,6 +35,7 @@ public class StarBolt : MonoBehaviour
 
         if (Vector2.Distance(transform.position, pos) <= hitDistance)
         {
+            if (target.ReduceLifetime(lifetimeDamage)) AudioManager.Play("GhostHit");
             target.ReduceLifetime(lifetimeDamage);
             Destroy(gameObject);
         }

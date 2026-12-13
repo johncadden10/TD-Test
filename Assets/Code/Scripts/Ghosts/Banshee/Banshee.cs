@@ -125,6 +125,8 @@ public class Banshee : Ghost
             GameObject fx = Instantiate(pulseEffectPrefab, transform.position, Quaternion.identity);
             fx.transform.localScale = Vector3.one * radius * 2f; // assumes a 1-unit sprite
         }
+
+        AudioManager.Play("BansheePulse");
     }
 
     // ---- stars that die inside the scream radius explode ----
@@ -148,6 +150,8 @@ public class Banshee : Ghost
             GameObject fx = Instantiate(killBlastEffectPrefab, pos, Quaternion.identity);
             fx.transform.localScale = Vector3.one * KillBlastRadius * 2f;
         }
+
+        AudioManager.Play("BansheeRupture");
     }
 
     private List<Health> StarsInRadius(float radius)

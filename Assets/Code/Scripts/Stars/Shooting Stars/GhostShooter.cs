@@ -37,6 +37,8 @@ public class GhostShooter : MonoBehaviour
         // weakened stars deal less damage, applied when the shot is fired
         float damage = lifetimeDamage * (status != null ? status.DamageDealtMultiplier : 1f);
 
+        AudioManager.Play("StarShoot");
+
         if (boltPrefab == null)
         {
             target.ReduceLifetime(damage); // fallback: instant effect

@@ -307,6 +307,8 @@ public abstract class Ghost : MonoBehaviour
         if (!PhaseOnAttack) return false;
         if (Time.time < nextPhaseAllowed) return false;
 
+        AudioManager.Play("VanishPhase");
+
         phaseUntil = Time.time + PhaseDuration;
         nextPhaseAllowed = phaseUntil + PhaseCooldown;
         AddLifetime(PhaseLifetimeRegen);
@@ -335,12 +337,13 @@ public abstract class Ghost : MonoBehaviour
         phaseUntil = Mathf.Max(phaseUntil, Time.time + duration);
     }
 
-    public void ReduceLifetime(float seconds)
+    public bool ReduceLifetime(float seconds)
     {
-        if (!IsAlive || isDying) return;
-        if (AbsorbStarAttack()) return;
+        if (!IsAlive || isDying) return false;
+        if (AbsorbStarAttack()) return false;
         lifetimeRemaining -= seconds;
         if (seconds > 0f) OnLifetimeReduced?.Invoke(seconds);
+        return true;
     }
 
     public void AddLifetime(float seconds)

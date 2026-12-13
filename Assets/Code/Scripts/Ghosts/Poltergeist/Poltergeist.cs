@@ -39,6 +39,8 @@ public class Poltergeist : Ghost
         float step = pelletCount > 1 ? spread / (pelletCount - 1) : 0f;
         float start = -spread / 2f;
 
+        AudioManager.Play("PoltergeistThrow");
+
         for (int i = 0; i < pelletCount; i++)
         {
             Vector2 dir = Rotate(baseDir, start + step * i);
@@ -61,6 +63,8 @@ public class Poltergeist : Ghost
 
         GameObject obj = Instantiate(boulderPrefab, firingPoint.position, Quaternion.identity);
         Projectile p = obj.GetComponent<Projectile>();
+
+        AudioManager.Play("PoltergeistThrow");
 
         p.SetDamageType(DamageType);
         p.StunOnHit = BoulderStun;
@@ -92,6 +96,8 @@ public class Poltergeist : Ghost
         Vector2 baseDir = heading != Vector2.zero ? heading.normalized : Vector2.right;
         float step = count > 1 ? spread / (count - 1) : 0f;
         float start = -spread / 2f;
+
+        AudioManager.Play("PoltergeistBoulder");
 
         for (int i = 0; i < count; i++)
         {

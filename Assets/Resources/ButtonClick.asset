@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: ButtonClick
   m_EditorClassIdentifier: 
   clips:
-  - {fileID: 8300000, guid: e6edcc53b6f7c0745bae398b8ae72e76, type: 3}
-  volume: 0.3
+  - {fileID: 8300000, guid: 610c2e78ef245a04595731b9e0fcc87a, type: 3}
+  volume: 0.28
   pitchRange: {x: 1, y: 1}
   minInterval: 0.02

@@ -34,6 +34,8 @@ public class Phantom : Ghost
         float step = ShotCount > 1 ? SpreadAngle / (ShotCount - 1) : 0f;
         float start = -SpreadAngle / 2f;
 
+        AudioManager.Play("PhantomShoot");
+
         for (int i = 0; i < ShotCount; i++)
         {
             Vector2 dir = Rotate(baseDir, start + step * i);

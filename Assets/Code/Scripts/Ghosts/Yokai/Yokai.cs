@@ -75,6 +75,7 @@ public class Yokai : Ghost
         {
             Detonate(blast);
         }
+        AudioManager.Play("YokaiExplosion");
 
         Destroy(gameObject);
     }
