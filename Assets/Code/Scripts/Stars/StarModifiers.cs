@@ -29,7 +29,7 @@ public static class StarModifiers
             ConstellationLink link = star.GetComponent<ConstellationLink>();
             if (link == null) link = star.AddComponent<ConstellationLink>();
             link.Setup(ahead, visuals); // ahead is null for the head
-            StarIntroManager.Notify("constellation", star.transform);
+            StarIntroManager.Notify("constellations", star.transform);
         }
 
         star.GetComponent<Health>().RefreshModifiers();

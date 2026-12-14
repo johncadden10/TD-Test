@@ -54,7 +54,13 @@ public class ConstellationLink : MonoBehaviour, IDamageModifier
 
     public void Modify(ref DamageInfo info)
     {
-        if (IsBlocked) info.amount = 0f;
+        if (!IsBlocked) return;
+
+        // status ticks like burn would play it constantly
+        if (!info.fromStatus && info.amount > 0f)
+            AudioManager.Play("ConstellationHit");
+
+        info.amount = 0f;
     }
 
     // status controllers of every star behind this one

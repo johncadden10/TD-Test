@@ -46,3 +46,8 @@ MonoBehaviour:
     description: Fast but weak stars that can only be damaged when in close proximity
       to other ghosts.
     icon: {fileID: 8539674532320271272, guid: 9cb0e59fd00a02841952f3e859dfae5c, type: 3}
+  - enemyId: constellations
+    displayName: Constellations
+    description: A star modifier that links stars together. Only the star in the
+      front of the link can take damage.
+    icon: {fileID: 5982148812253898454, guid: be5a51cdd6ddc344d88fffdfa3193994, type: 3}

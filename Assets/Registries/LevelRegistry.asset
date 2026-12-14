@@ -32,6 +32,7 @@ MonoBehaviour:
       waves: {fileID: 11400000, guid: b6b9a761b220cb249a3904ecca9b4c57, type: 2}
       startingEcto: 125
       tutorial: {fileID: 11400000, guid: b8d165d77e86e03479e37da1d3b95264, type: 2}
+      music: {fileID: 0}
     - levelId: world1_level2
       displayName: Level 1-2
       sceneName: Level
@@ -48,6 +49,7 @@ MonoBehaviour:
       waves: {fileID: 11400000, guid: bed1eec319919f84e89f10b75b9dadfb, type: 2}
       startingEcto: 125
       tutorial: {fileID: 11400000, guid: dec32cc9c44c658429af759420142800, type: 2}
+      music: {fileID: 0}
     - levelId: world1_level3
       displayName: Level 1-3
       sceneName: Level
@@ -64,6 +66,7 @@ MonoBehaviour:
       waves: {fileID: 11400000, guid: 2dfcd6496c8b6194ca97e59db40cdbca, type: 2}
       startingEcto: 125
       tutorial: {fileID: 0}
+      music: {fileID: 0}
     - levelId: world1_level4
       displayName: Level 1-4
       sceneName: Level
@@ -81,6 +84,7 @@ MonoBehaviour:
       waves: {fileID: 11400000, guid: 7f8ff3e7775966249867bac3246b158b, type: 2}
       startingEcto: 125
       tutorial: {fileID: 0}
+      music: {fileID: 0}
     - levelId: world1_level5
       displayName: Level 1-5
       sceneName: Level
@@ -98,6 +102,7 @@ MonoBehaviour:
       waves: {fileID: 11400000, guid: 1e9c764aaf3d7604398518c7f5dc9ce1, type: 2}
       startingEcto: 125
       tutorial: {fileID: 0}
+      music: {fileID: 0}
     - levelId: world1_level6
       displayName: Level 1-6
       sceneName: Level
@@ -116,6 +121,7 @@ MonoBehaviour:
       waves: {fileID: 11400000, guid: 09f357c19b184f640b25823d3c5b7119, type: 2}
       startingEcto: 125
       tutorial: {fileID: 0}
+      music: {fileID: 0}
     - levelId: world1_level7
       displayName: Level 1-7
       sceneName: Level
@@ -134,11 +140,12 @@ MonoBehaviour:
       waves: {fileID: 11400000, guid: 5668df1dc4be68c419676edcf60ada6d, type: 2}
       startingEcto: 125
       tutorial: {fileID: 0}
+      music: {fileID: 0}
     - levelId: world1_level8
       displayName: Level 1-8
       sceneName: Level
       essenceReward: 850
-      worldIndex: 9
+      worldIndex: 7
       mapPosition: {x: 480, y: -120}
       connections: 0600000008000000
       preview: {fileID: 0}
@@ -153,6 +160,48 @@ MonoBehaviour:
       waves: {fileID: 11400000, guid: b304c963e3da3d94c84c85baf4b3bce4, type: 2}
       startingEcto: 125
       tutorial: {fileID: 0}
+      music: {fileID: 0}
+    - levelId: world1_level9
+      displayName: Level 1-9
+      sceneName: Level
+      essenceReward: 950
+      worldIndex: 8
+      mapPosition: {x: 520, y: 20}
+      connections: 0700000009000000
+      preview: {fileID: 0}
+      enemyTypes:
+      - red_star
+      - yellow_star
+      - blue_star
+      - red_shooting_star
+      - constellations
+      towerSlotCount: 4
+      layoutPrefab: {fileID: 2974435398913908714, guid: 96f442fceebcd2543859b7da2bb49996, type: 3}
+      waves: {fileID: 11400000, guid: d2db01ed7719696418b1f2ad1e887f7c, type: 2}
+      startingEcto: 125
+      tutorial: {fileID: 0}
+      music: {fileID: 0}
+    - levelId: world1_level10
+      displayName: Level 1-10
+      sceneName: Level
+      essenceReward: 1150
+      worldIndex: 9
+      mapPosition: {x: 440, y: 140}
+      connections: 080000000a000000
+      preview: {fileID: 0}
+      enemyTypes:
+      - red_star
+      - yellow_star
+      - blue_star
+      - red_shooting_star
+      - protostar
+      - constellations
+      towerSlotCount: 4
+      layoutPrefab: {fileID: 2974435398913908714, guid: 1bc09d0bf8e6f6d4780257be9cb8b676, type: 3}
+      waves: {fileID: 11400000, guid: d2f097b8de263014fb735bc7d60d9f5a, type: 2}
+      startingEcto: 125
+      tutorial: {fileID: 0}
+      music: {fileID: 0}
   - worldName: Mansion
     background: {fileID: 0}
     constellationColor: {r: 1, g: 0.71290123, b: 0, a: 0}

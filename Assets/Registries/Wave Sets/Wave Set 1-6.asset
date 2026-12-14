@@ -40,7 +40,7 @@ MonoBehaviour:
     duration: 26
     enemyGroups:
     - enemyPrefab: {fileID: 3903896035924657682, guid: 813cbaadc54dc4c4392a0642fca5297a, type: 3}
-      count: 3
+      count: 2
       spawnInterval: 2
       belted: 0
       fused: 0
@@ -120,7 +120,7 @@ MonoBehaviour:
       fused: 0
       constellation: 0
     - enemyPrefab: {fileID: 3903896035924657682, guid: 813cbaadc54dc4c4392a0642fca5297a, type: 3}
-      count: 5
+      count: 4
       spawnInterval: 1
       belted: 0
       fused: 0
@@ -183,7 +183,7 @@ MonoBehaviour:
       fused: 0
       constellation: 0
     - enemyPrefab: {fileID: 3903896035924657682, guid: 93ceb7f2ef91fc04f8453e6b0f7c9c91, type: 3}
-      count: 8
+      count: 6
       spawnInterval: 1
       belted: 0
       fused: 0

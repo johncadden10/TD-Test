@@ -67,11 +67,16 @@ public class BuildButton : MonoBehaviour, IPointerDownHandler
 
     private void Activate(bool fromKeyboard)
     {
-        if (BuildManager.main.IsOnCooldown(entry)) return;
+        if (BuildManager.main.IsOnCooldown(entry)) 
+        {
+            AudioManager.Play("Unavailable");
+            return;
+        }
 
         if (entry.tower.cost > LevelManager.main.ecto)
         {
             Debug.Log("Insufficient Ecto!");
+            AudioManager.Play("Unavailable");
             return;
         }
 

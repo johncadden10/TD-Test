@@ -14,6 +14,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   clips:
   - {fileID: 8300000, guid: 2e785b02d97bb894f9475edf4893e0c4, type: 3}
-  volume: 0.5
+  volume: 0.55
   pitchRange: {x: 0.95, y: 1.05}
   minInterval: 0.05

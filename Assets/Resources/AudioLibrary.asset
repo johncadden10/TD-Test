@@ -25,14 +25,16 @@ MonoBehaviour:
   soundEffects:
   - {fileID: 11400000, guid: ff3593864c8e1c24aa0be6223b973bad, type: 2}
   - {fileID: 11400000, guid: 583d6698d91a5ce4f8bfaac351a171b6, type: 2}
-  - {fileID: 11400000, guid: 585bd3b46a245334f8f3f0840093116e, type: 2}
-  - {fileID: 11400000, guid: aa292f6502ae5ef4181d15a0778875af, type: 2}
+  - {fileID: 11400000, guid: 47ad155a5784d894eacd4add0c1bb4b7, type: 2}
   - {fileID: 11400000, guid: 29a72dfbbeac52a4084ed91d9a9f1686, type: 2}
   - {fileID: 11400000, guid: 0026e857b4760fd4598451cd7f6804ff, type: 2}
   - {fileID: 11400000, guid: 98ec63d2abd82c74fb04fb0ab76931f4, type: 2}
   - {fileID: 11400000, guid: 8e7073c7df66fa24b8add677d8abc159, type: 2}
   - {fileID: 11400000, guid: 2e217fe104c40524f86c7bed24d3f973, type: 2}
+  - {fileID: 11400000, guid: 585bd3b46a245334f8f3f0840093116e, type: 2}
   - {fileID: 11400000, guid: 31c71b6ca0eac2f4c9743617bb0719b7, type: 2}
+  - {fileID: 11400000, guid: aa292f6502ae5ef4181d15a0778875af, type: 2}
+  - {fileID: 11400000, guid: 784aaffc30bba1d4eb65107948a9eee7, type: 2}
   - {fileID: 11400000, guid: ed20e7f5046b5734f992937b9288232b, type: 2}
   - {fileID: 11400000, guid: e92d3118e97826d4e9dc17016dc8c9b9, type: 2}
   - {fileID: 11400000, guid: 529136b942a956f4c99db9680ead3753, type: 2}
@@ -43,6 +45,8 @@ MonoBehaviour:
   - {fileID: 11400000, guid: a3a352c2597f88f49ad847e1c04ec0a4, type: 2}
   - {fileID: 11400000, guid: e6fb33dd3e55fbb4d9cb9c33801c1241, type: 2}
   - {fileID: 11400000, guid: 62c52dc38cfc30c42835407ae30f593d, type: 2}
+  - {fileID: 11400000, guid: a3efe956188c06643a58f90dbd8de4dd, type: 2}
+  - {fileID: 11400000, guid: 8efac043a68b6574da98d9697f11a7a0, type: 2}
   - {fileID: 11400000, guid: fb53dd8bc927a084ebc6f2a0ee36b14e, type: 2}
   - {fileID: 11400000, guid: 8f5c878d11d88f046a16eb0f280bfe00, type: 2}
   musicFadeTime: 1

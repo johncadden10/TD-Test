@@ -58,6 +58,8 @@ public class Spirit : Ghost
 
         ShowBeam(origin, h.transform.position);
 
+        AudioManager.Play("SpiritShoot");
+
         // immune to cold or magic (or blocked, or under a Fusion threshold): the hit doesn't land, so nothing else happens
         bool landed = h.TakeDamage(MakeDamage(attackDamage));
         if (!landed) return;
@@ -108,6 +110,8 @@ public class Spirit : Ghost
 
         if (snapEffectPrefab != null)
             Instantiate(snapEffectPrefab, transform.position, Quaternion.identity);
+
+        AudioManager.Play("SpiritFrostbite");
     }
 
     // ---- helpers ----

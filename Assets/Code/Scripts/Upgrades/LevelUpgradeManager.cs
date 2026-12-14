@@ -37,8 +37,16 @@ public class LevelUpgradeManager : MonoBehaviour
     {
         UpgradeTier next = GetNextTier(entry);
         if (next == null) return false;                 // maxed
-        if (!IsUnlockedInHub(next)) return false;       // not unlocked with Essence yet
-        if (!LevelManager.main.SpendEcto(next.ectoCost)) return false;
+        if (!IsUnlockedInHub(next)) 
+        {
+            AudioManager.Play("Unavailable");
+            return false;       // not unlocked with Essence yet
+        }
+        if (!LevelManager.main.SpendEcto(next.ectoCost)) 
+        {
+            AudioManager.Play("Unavailable");
+            return false;
+        }
 
         tiers[entry.tower.towerId] = GetTier(entry.tower.towerId) + 1;
         onUpgradesChanged.Invoke();
