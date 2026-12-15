@@ -18,6 +18,8 @@ GameObject:
   - component: {fileID: 634580855661544790}
   - component: {fileID: 5867558499498889894}
   - component: {fileID: 7466251230587490938}
+  - component: {fileID: -866012087844344232}
+  - component: {fileID: 8671842122978215165}
   m_Layer: 6
   m_Name: Galaxy
   m_TagString: Enemy
@@ -184,7 +186,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 804fcd8c63f084e4eaeb51f8959ba99d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  hitPoints: 2048
+  hitPoints: 1024
   livesToSubtract: 20
   currencyWorth: 0
   deathEffectPrefab: {fileID: 0}
@@ -257,3 +259,43 @@ MonoBehaviour:
   strength: 0.7
   flashColor: {r: 1, g: 1, b: 1, a: 1}
   skipStatusDamage: 0
+--- !u!114 &-866012087844344232
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2043083814474225297}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2350b5781c54918408b09115983653c1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  animator: {fileID: 8671842122978215165}
+  tierThresholds:
+  - 768
+  - 512
+  - 256
+  - 128
+--- !u!95 &8671842122978215165
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2043083814474225297}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: aa55664ee4007ff49894cbae707bb8bd, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0

@@ -1,0 +1,652 @@
+fileFormatVersion: 2
+guid: 1f53f7acceae94f4d928809ec8ec4afd
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1886252118888916049
+    second: YellowShootingStarSS_0
+  - first:
+      213: -845999831884956349
+    second: YellowShootingStarSS_1
+  - first:
+      213: -7134431279692317120
+    second: YellowShootingStarSS_2
+  - first:
+      213: 4304294741369896669
+    second: YellowShootingStarSS_3
+  - first:
+      213: 2347986829822650709
+    second: YellowShootingStarSS_4
+  - first:
+      213: -6303116794775109798
+    second: YellowShootingStarSS_5
+  - first:
+      213: 7948114798047716926
+    second: YellowShootingStarSS_6
+  - first:
+      213: -791071314784612937
+    second: YellowShootingStarSS_7
+  - first:
+      213: 1667584689132383714
+    second: YellowShootingStarSS_8
+  - first:
+      213: -4284696051493461071
+    second: YellowShootingStarSS_9
+  - first:
+      213: 3454584851445017069
+    second: YellowShootingStarSS_10
+  - first:
+      213: -1995077570494147553
+    second: YellowShootingStarSS_11
+  - first:
+      213: 2772909026920493383
+    second: YellowShootingStarSS_12
+  - first:
+      213: 672459810655061223
+    second: YellowShootingStarSS_13
+  - first:
+      213: 5700604991431750131
+    second: YellowShootingStarSS_14
+  - first:
+      213: 8694819802422930466
+    second: YellowShootingStarSS_15
+  - first:
+      213: -9221528902458690404
+    second: YellowShootingStarSS_16
+  - first:
+      213: -3191538868434651156
+    second: YellowShootingStarSS_17
+  - first:
+      213: 6605645755303040399
+    second: YellowShootingStarSS_18
+  - first:
+      213: -2434321056935191540
+    second: YellowShootingStarSS_19
+  - first:
+      213: 4250240092449284773
+    second: YellowShootingStarSS_20
+  - first:
+      213: -2692089404091400287
+    second: YellowShootingStarSS_21
+  - first:
+      213: -5268906218440035212
+    second: YellowShootingStarSS_22
+  - first:
+      213: 4100123233124887361
+    second: YellowShootingStarSS_23
+  - first:
+      213: -494164970135741953
+    second: YellowShootingStarSS_24
+  - first:
+      213: -4622612614997612356
+    second: YellowShootingStarSS_25
+  - first:
+      213: 4433163790039239030
+    second: YellowShootingStarSS_26
+  - first:
+      213: 5172513725480984521
+    second: YellowShootingStarSS_27
+  - first:
+      213: -9005037399304281700
+    second: YellowShootingStarSS_28
+  - first:
+      213: 5979238840718336902
+    second: YellowShootingStarSS_29
+  - first:
+      213: -1088452440369238374
+    second: YellowShootingStarSS_30
+  - first:
+      213: 4865788789823388742
+    second: YellowShootingStarSS_31
+  - first:
+      213: 8621286739872089538
+    second: YellowShootingStarSS_32
+  - first:
+      213: -3411253379380234756
+    second: YellowShootingStarSS_33
+  - first:
+      213: 7680799733289216621
+    second: YellowShootingStarSS_34
+  - first:
+      213: -1318290164664605435
+    second: YellowShootingStarSS_35
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: YellowShootingStarSS_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fab5cc011bfa2d5e0800000000000000
+      internalID: -1886252118888916049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YellowShootingStarSS_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34df47c92a76244f0800000000000000
+      internalID: -845999831884956349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YellowShootingStarSS_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04ef08b0d886dfc90800000000000000
+      internalID: -7134431279692317120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YellowShootingStarSS_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dde3feb134debbb30800000000000000
+      internalID: 4304294741369896669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YellowShootingStarSS_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 559efd0e499b59020800000000000000
+      internalID: 2347986829822650709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YellowShootingStarSS_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5f71a5aba4d688a0800000000000000
+      internalID: -6303116794775109798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YellowShootingStarSS_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e36e8a34c406d4e60800000000000000
+      internalID: 7948114798047716926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YellowShootingStarSS_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bd034a94dc8505f0800000000000000
+      internalID: -791071314784612937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YellowShootingStarSS_8
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2edad948073742710800000000000000
+      internalID: 1667584689132383714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YellowShootingStarSS_9
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b3a63874a3b984c0800000000000000
+      internalID: -4284696051493461071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YellowShootingStarSS_10
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de963d48e9621ff20800000000000000
+      internalID: 3454584851445017069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YellowShootingStarSS_11
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f14d85f158f0054e0800000000000000
+      internalID: -1995077570494147553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YellowShootingStarSS_12
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 741f118811a5b7620800000000000000
+      internalID: 2772909026920493383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YellowShootingStarSS_13
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e442db82ae055900800000000000000
+      internalID: 672459810655061223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YellowShootingStarSS_14
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f1bb1f590e9c1f40800000000000000
+      internalID: 5700604991431750131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YellowShootingStarSS_15
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22c637d0b843aa870800000000000000
+      internalID: 8694819802422930466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YellowShootingStarSS_16
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c94b3fa225c860080800000000000000
+      internalID: -9221528902458690404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YellowShootingStarSS_17
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce7b9140f4065b3d0800000000000000
+      internalID: -3191538868434651156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: b933c54a1ba95744f9826504c531382d
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      YellowShootingStarSS_0: -1886252118888916049
+      YellowShootingStarSS_1: -845999831884956349
+      YellowShootingStarSS_10: 3454584851445017069
+      YellowShootingStarSS_11: -1995077570494147553
+      YellowShootingStarSS_12: 2772909026920493383
+      YellowShootingStarSS_13: 672459810655061223
+      YellowShootingStarSS_14: 5700604991431750131
+      YellowShootingStarSS_15: 8694819802422930466
+      YellowShootingStarSS_16: -9221528902458690404
+      YellowShootingStarSS_17: -3191538868434651156
+      YellowShootingStarSS_2: -7134431279692317120
+      YellowShootingStarSS_3: 4304294741369896669
+      YellowShootingStarSS_4: 2347986829822650709
+      YellowShootingStarSS_5: -6303116794775109798
+      YellowShootingStarSS_6: 7948114798047716926
+      YellowShootingStarSS_7: -791071314784612937
+      YellowShootingStarSS_8: 1667584689132383714
+      YellowShootingStarSS_9: -4284696051493461071
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

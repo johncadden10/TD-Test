@@ -60,7 +60,7 @@ MonoBehaviour:
   healthBar: {fileID: 7449889640111348040}
   targetingRange: 3
   attackSpeed: 1
-  lifetime: 64
+  lifetime: 54
   attackDamage: 10
   preDeathDuration: 1
   retargetInterval: 0.1

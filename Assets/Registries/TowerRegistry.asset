@@ -58,14 +58,14 @@ MonoBehaviour:
         displayName: Flaming Orbs
         description: Orbs burn stars, dealing fire damage over time.
         cost: 50
-        ectoCost: 150
+        ectoCost: 175
         modifierPrefab: {fileID: 735922247001707355, guid: 9ab656a336bf5a04b930b688104b04fd, type: 3}
         icon: {fileID: -8076217689053580427, guid: a3da3c9ad31fc1048bd171b08ff14d9a, type: 3}
       - upgradeId: phantom_2_2
         displayName: Orb Growth
         description: Orbs increase in size and damage as they travel. Phantoms gain
           slightly increased range.
-        cost: 450
+        cost: 350
         ectoCost: 325
         modifierPrefab: {fileID: 735922247001707355, guid: f59fecee314152248ba238be46ed40f3, type: 3}
         icon: {fileID: -7518117131340026925, guid: db85df4715de1d1458125262832ac90e, type: 3}
@@ -73,7 +73,7 @@ MonoBehaviour:
         displayName: Scorched Earth
         description: Orbs leave temporary flames on the field where any stars were
           hit.
-        cost: 1000
+        cost: 600
         ectoCost: 400
         modifierPrefab: {fileID: 735922247001707355, guid: f356c5073b0bff34abcf7a70d312c05b, type: 3}
         icon: {fileID: 8911441212607079770, guid: 65f372ee9688ed143804c085aca8f45d, type: 3}
@@ -105,14 +105,14 @@ MonoBehaviour:
       - upgradeId: reaper_1_2
         displayName: Explosive Souls
         description: Vengeful souls explode on contact.
-        cost: 400
+        cost: 225
         ectoCost: 350
         modifierPrefab: {fileID: 5066518819745044181, guid: 36fccaa24bb342944a8060d0a7eaa1fa, type: 3}
         icon: {fileID: -7518117131340026925, guid: db85df4715de1d1458125262832ac90e, type: 3}
       - upgradeId: reaper_1_3
         displayName: Rapid Harvest
         description: Harvests souls much faster, but souls provide less ecto.
-        cost: 1200
+        cost: 550
         ectoCost: 550
         modifierPrefab: {fileID: 5066518819745044181, guid: 361f0f6f6989b54418519f17852d5b5c, type: 3}
         icon: {fileID: 8911441212607079770, guid: 65f372ee9688ed143804c085aca8f45d, type: 3}
@@ -129,14 +129,14 @@ MonoBehaviour:
       - upgradeId: reaper_2_2
         displayName: Coworkers
         description: Reapers work faster when adjacent to other reapers.
-        cost: 600
+        cost: 350
         ectoCost: 250
         modifierPrefab: {fileID: 5066518819745044181, guid: 361097da8bd78db409a37a6008006de3, type: 3}
         icon: {fileID: -7518117131340026925, guid: db85df4715de1d1458125262832ac90e, type: 3}
       - upgradeId: reaper_2_3
         displayName: Older and Wiser
         description: Souls increase in value the longer the reaper is alive.
-        cost: 1500
+        cost: 650
         ectoCost: 525
         modifierPrefab: {fileID: 5066518819745044181, guid: eb46d98d07fe0e94db6840c5765bc251, type: 3}
         icon: {fileID: 8911441212607079770, guid: 65f372ee9688ed143804c085aca8f45d, type: 3}
@@ -168,14 +168,14 @@ MonoBehaviour:
         displayName: Cloudburst
         description: Clouds blow up after a short delay upon impact, dealing damage
           twice.
-        cost: 325
+        cost: 125
         ectoCost: 175
         modifierPrefab: {fileID: 4914684363805038858, guid: 28c77310df63a744d8f5ff849802e6bd, type: 3}
         icon: {fileID: -7518117131340026925, guid: db85df4715de1d1458125262832ac90e, type: 3}
       - upgradeId: vanish_1_3
         displayName: Multi-Cloud
         description: Fires three clouds at once.
-        cost: 900
+        cost: 300
         ectoCost: 375
         modifierPrefab: {fileID: 4914684363805038858, guid: 736c8d090b7ea8c44881590382199fb2, type: 3}
         icon: {fileID: 8911441212607079770, guid: 65f372ee9688ed143804c085aca8f45d, type: 3}
@@ -193,7 +193,7 @@ MonoBehaviour:
       - upgradeId: vanish_2_2
         displayName: Reclamation
         description: Replenishes lifetime when phasing.
-        cost: 250
+        cost: 175
         ectoCost: 200
         modifierPrefab: {fileID: 4914684363805038858, guid: 00c24169398bdc844a8e231e98cf694d, type: 3}
         icon: {fileID: -7518117131340026925, guid: db85df4715de1d1458125262832ac90e, type: 3}
@@ -201,7 +201,7 @@ MonoBehaviour:
         displayName: Phase Share
         description: Phase gets shared with surrounding ghosts, including a percentage
           of lifetime gain. Further increases lifetime.
-        cost: 800
+        cost: 350
         ectoCost: 325
         modifierPrefab: {fileID: 4914684363805038858, guid: 4970afbe9257afb4eae05e42688a99b3, type: 3}
         icon: {fileID: 8911441212607079770, guid: 65f372ee9688ed143804c085aca8f45d, type: 3}
@@ -233,7 +233,7 @@ MonoBehaviour:
         displayName: Pulse Scream
         description: Banshees let out an additional pulse scream in a wide radius
           that amplifies ghosts with additional projectile pierce.
-        cost: 400
+        cost: 275
         ectoCost: 275
         modifierPrefab: {fileID: 7111036167356293165, guid: 29dfbfbf1356696458e5a4b752c425cd, type: 3}
         icon: {fileID: -7518117131340026925, guid: db85df4715de1d1458125262832ac90e, type: 3}
@@ -241,7 +241,7 @@ MonoBehaviour:
         displayName: Crippling Pulse
         description: Pulse screams additionally weaken stars, casuing them to deal
           less damage.
-        cost: 1200
+        cost: 350
         ectoCost: 350
         modifierPrefab: {fileID: 7111036167356293165, guid: f9fa3f1f27e83a64694761f1d5d343fd, type: 3}
         icon: {fileID: 8911441212607079770, guid: 65f372ee9688ed143804c085aca8f45d, type: 3}
@@ -258,7 +258,7 @@ MonoBehaviour:
       - upgradeId: banshee_2_2
         displayName: Worldwide Screams
         description: Increases scream radius.
-        cost: 600
+        cost: 175
         ectoCost: 250
         modifierPrefab: {fileID: 7111036167356293165, guid: 00729246ffc323d4eba42b5fbefcaef6, type: 3}
         icon: {fileID: -7518117131340026925, guid: db85df4715de1d1458125262832ac90e, type: 3}
@@ -266,7 +266,7 @@ MonoBehaviour:
         displayName: Rupture
         description: Targets killed in banshees radius explode, dealing massive damage
           to nearby stars.
-        cost: 1500
+        cost: 375
         ectoCost: 400
         modifierPrefab: {fileID: 7111036167356293165, guid: d27c857b86b34b84dbe9223be10430e9, type: 3}
         icon: {fileID: 8911441212607079770, guid: 65f372ee9688ed143804c085aca8f45d, type: 3}
@@ -299,14 +299,14 @@ MonoBehaviour:
         displayName: Stunning Blast
         description: Any star that takes damage from the residual flames is stunned
           until the disappear.
-        cost: 400
+        cost: 150
         ectoCost: 225
         modifierPrefab: {fileID: 2287601713824298542, guid: 23b5e2e51a65b6041a256794460c1aaf, type: 3}
         icon: {fileID: -7518117131340026925, guid: db85df4715de1d1458125262832ac90e, type: 3}
       - upgradeId: yokai_1_3
         displayName: Nuclear Explosion
         description: Gives additional range.
-        cost: 1200
+        cost: 300
         ectoCost: 350
         modifierPrefab: {fileID: 2287601713824298542, guid: 3057929222eac4d4c866f1b7d676f354, type: 3}
         icon: {fileID: 8911441212607079770, guid: 65f372ee9688ed143804c085aca8f45d, type: 3}
@@ -324,7 +324,7 @@ MonoBehaviour:
       - upgradeId: yokai_2_2
         displayName: Overstay
         description: Yokai's burst can now overheal ghosts up to 15 seconds.
-        cost: 600
+        cost: 325
         ectoCost: 175
         modifierPrefab: {fileID: 2287601713824298542, guid: ff8771833d3ba0749b955cf35651409f, type: 3}
         icon: {fileID: -7518117131340026925, guid: db85df4715de1d1458125262832ac90e, type: 3}
@@ -332,7 +332,7 @@ MonoBehaviour:
         displayName: Thrive
         description: Yokai's burst gives ghosts even more of their lifetime back.
           Ghosts have increased rate of fire while overhealed.
-        cost: 1500
+        cost: 550
         ectoCost: 300
         modifierPrefab: {fileID: 2287601713824298542, guid: 36454221c091ecf49b088049564d95e1, type: 3}
         icon: {fileID: 8911441212607079770, guid: 65f372ee9688ed143804c085aca8f45d, type: 3}
@@ -363,7 +363,7 @@ MonoBehaviour:
       - upgradeId: spirit_1_2
         displayName: Permafrost
         description: Stars stay chilled even after thawing.
-        cost: 400
+        cost: 150
         ectoCost: 225
         modifierPrefab: {fileID: 1419669052618122590, guid: 3127e0f800664604a9cfe72299c175dd, type: 3}
         icon: {fileID: -7518117131340026925, guid: db85df4715de1d1458125262832ac90e, type: 3}
@@ -371,7 +371,7 @@ MonoBehaviour:
         displayName: Brittle
         description: 'Chilled stars are weakened and vulnerable, dealing less damage
           and taking additional damage from outside sources. '
-        cost: 1200
+        cost: 300
         ectoCost: 400
         modifierPrefab: {fileID: 1419669052618122590, guid: 31df59822d12e7d4d8ebf23b716a3b2d, type: 3}
         icon: {fileID: 8911441212607079770, guid: 65f372ee9688ed143804c085aca8f45d, type: 3}
@@ -388,14 +388,14 @@ MonoBehaviour:
       - upgradeId: spirit_2_2
         displayName: Frostbite
         description: When spirit takes damage, temporarily chill every star on screen.
-        cost: 600
+        cost: 275
         ectoCost: 275
         modifierPrefab: {fileID: 1419669052618122590, guid: 41a1f26d3cbfdb149b215bf8d7600b1d, type: 3}
         icon: {fileID: -7518117131340026925, guid: db85df4715de1d1458125262832ac90e, type: 3}
       - upgradeId: spirit_2_3
         displayName: Blizzard
         description: Spirit gains increased range and attack speed.
-        cost: 1500
+        cost: 350
         ectoCost: 400
         modifierPrefab: {fileID: 1419669052618122590, guid: d111c26f4f717fc4ca15525837b838e4, type: 3}
         icon: {fileID: 8911441212607079770, guid: 65f372ee9688ed143804c085aca8f45d, type: 3}
@@ -411,7 +411,7 @@ MonoBehaviour:
     icon: {fileID: 3086133501085875104, guid: aa8eeff14fdec8749929a1e49424ad8c, type: 3}
     levelSlotSprite: {fileID: -277448660, guid: 392feef490ce84b4a8ba723234a5494d, type: 3}
     unlockedByDefault: 0
-    unlockedAfterLevel: 8
+    unlockedAfterLevel: 9
     upgradePaths:
     - pathId: poltergeist_path_1
       displayName: Path 1
@@ -426,14 +426,14 @@ MonoBehaviour:
       - upgradeId: poltergeist_1_2
         displayName: Shattering Shards
         description: Shards split off into fragments at the end of their travel time.
-        cost: 400
+        cost: 375
         ectoCost: 300
         modifierPrefab: {fileID: 3468984008453022493, guid: f338b3107f50a62438a8fa7ccbb18712, type: 3}
         icon: {fileID: -7518117131340026925, guid: db85df4715de1d1458125262832ac90e, type: 3}
       - upgradeId: poltergeist_1_3
         displayName: Rapid Fire
-        description: 
-        cost: 1200
+        description: Throws shards much more frequently.
+        cost: 600
         ectoCost: 425
         modifierPrefab: {fileID: 3468984008453022493, guid: 365a019422e41bc4daa0106905bcbe78, type: 3}
         icon: {fileID: 8911441212607079770, guid: 65f372ee9688ed143804c085aca8f45d, type: 3}
@@ -451,15 +451,14 @@ MonoBehaviour:
         displayName: Bowling Boulder
         description: High damage boulders are rolled forward, and explode with debris
           attack upon contact with a star.
-        cost: 600
+        cost: 325
         ectoCost: 325
         modifierPrefab: {fileID: 3468984008453022493, guid: 6b5a6521aefcfd74684ca7e563270dbc, type: 3}
         icon: {fileID: -7518117131340026925, guid: db85df4715de1d1458125262832ac90e, type: 3}
       - upgradeId: poltergeist_2_3
         displayName: Sudden Impact
-        description: Boulders that come in contact with the track roll backwards
-          along the path.
-        cost: 1500
+        description: Boulders stun impacted stars.
+        cost: 575
         ectoCost: 400
         modifierPrefab: {fileID: 3468984008453022493, guid: e8a0b3a2481508442bb6a1266fa47669, type: 3}
         icon: {fileID: 8911441212607079770, guid: 65f372ee9688ed143804c085aca8f45d, type: 3}

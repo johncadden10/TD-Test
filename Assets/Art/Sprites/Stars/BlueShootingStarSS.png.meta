@@ -1,0 +1,652 @@
+fileFormatVersion: 2
+guid: df398c865f2ab5e40a273d6f064a75bc
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3800032804330774254
+    second: BlueShootingStarSS_0
+  - first:
+      213: 8017556092025150834
+    second: BlueShootingStarSS_1
+  - first:
+      213: -4212016475253762339
+    second: BlueShootingStarSS_2
+  - first:
+      213: -1425637596422190440
+    second: BlueShootingStarSS_3
+  - first:
+      213: 8291035865869227377
+    second: BlueShootingStarSS_4
+  - first:
+      213: 2921403394966470205
+    second: BlueShootingStarSS_5
+  - first:
+      213: 4138289063591260192
+    second: BlueShootingStarSS_6
+  - first:
+      213: -4670742212376060879
+    second: BlueShootingStarSS_7
+  - first:
+      213: -4547833963787946329
+    second: BlueShootingStarSS_8
+  - first:
+      213: 7994114553384188607
+    second: BlueShootingStarSS_9
+  - first:
+      213: 2843024924317303198
+    second: BlueShootingStarSS_10
+  - first:
+      213: 5053577945629914879
+    second: BlueShootingStarSS_11
+  - first:
+      213: -1767779651477301278
+    second: BlueShootingStarSS_12
+  - first:
+      213: 2266885926177899680
+    second: BlueShootingStarSS_13
+  - first:
+      213: 8606403307959346064
+    second: BlueShootingStarSS_14
+  - first:
+      213: 1567566319148960216
+    second: BlueShootingStarSS_15
+  - first:
+      213: 8805206156113745537
+    second: BlueShootingStarSS_16
+  - first:
+      213: -1184899427866318395
+    second: BlueShootingStarSS_17
+  - first:
+      213: 7401168458739330187
+    second: BlueShootingStarSS_18
+  - first:
+      213: 5694883969851170881
+    second: BlueShootingStarSS_19
+  - first:
+      213: -4114996597897615289
+    second: BlueShootingStarSS_20
+  - first:
+      213: -6993044508803669121
+    second: BlueShootingStarSS_21
+  - first:
+      213: 5610356483621798894
+    second: BlueShootingStarSS_22
+  - first:
+      213: 5432955889786300826
+    second: BlueShootingStarSS_23
+  - first:
+      213: -8843439885060234754
+    second: BlueShootingStarSS_24
+  - first:
+      213: -4385595003362971309
+    second: BlueShootingStarSS_25
+  - first:
+      213: 5166362494503852858
+    second: BlueShootingStarSS_26
+  - first:
+      213: 848173269490639639
+    second: BlueShootingStarSS_27
+  - first:
+      213: -6414410880063885985
+    second: BlueShootingStarSS_28
+  - first:
+      213: 5748409791399243311
+    second: BlueShootingStarSS_29
+  - first:
+      213: 2182534311502151581
+    second: BlueShootingStarSS_30
+  - first:
+      213: -8294024438438568644
+    second: BlueShootingStarSS_31
+  - first:
+      213: -6323855246556489953
+    second: BlueShootingStarSS_32
+  - first:
+      213: -8676388715178251160
+    second: BlueShootingStarSS_33
+  - first:
+      213: 653735170092428574
+    second: BlueShootingStarSS_34
+  - first:
+      213: 8713380616775985293
+    second: BlueShootingStarSS_35
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: BlueShootingStarSS_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eee97fcb3bd6cb430800000000000000
+      internalID: 3800032804330774254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlueShootingStarSS_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27d9def69c4144f60800000000000000
+      internalID: 8017556092025150834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlueShootingStarSS_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd6186cf459eb85c0800000000000000
+      internalID: -4212016475253762339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlueShootingStarSS_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89a40dec82e173ce0800000000000000
+      internalID: -1425637596422190440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlueShootingStarSS_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1759825313daf0370800000000000000
+      internalID: 8291035865869227377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlueShootingStarSS_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3eb892d8e8ea8820800000000000000
+      internalID: 2921403394966470205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlueShootingStarSS_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 020bd3d4af72e6930800000000000000
+      internalID: 4138289063591260192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlueShootingStarSS_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13c17e954b03e2fb0800000000000000
+      internalID: -4670742212376060879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlueShootingStarSS_8
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a676fafa19d2e0c0800000000000000
+      internalID: -4547833963787946329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlueShootingStarSS_9
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbabe38e4dcc0fe60800000000000000
+      internalID: 7994114553384188607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlueShootingStarSS_10
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e91c38d0b14747720800000000000000
+      internalID: 2843024924317303198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlueShootingStarSS_11
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff6f406dd5ae12640800000000000000
+      internalID: 5053577945629914879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlueShootingStarSS_12
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e71888e5c59777e0800000000000000
+      internalID: -1767779651477301278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlueShootingStarSS_13
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a48a284db8957f10800000000000000
+      internalID: 2266885926177899680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlueShootingStarSS_14
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 093e9acb536107770800000000000000
+      internalID: 8606403307959346064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlueShootingStarSS_15
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d98dbe034d11c510800000000000000
+      internalID: 1567566319148960216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlueShootingStarSS_16
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1861e35d850623a70800000000000000
+      internalID: 8805206156113745537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlueShootingStarSS_17
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c9e67b8f346e8fe0800000000000000
+      internalID: -1184899427866318395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: e64f8ff1fe75612449bb23fbdefdd164
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      BlueShootingStarSS_0: 3800032804330774254
+      BlueShootingStarSS_1: 8017556092025150834
+      BlueShootingStarSS_10: 2843024924317303198
+      BlueShootingStarSS_11: 5053577945629914879
+      BlueShootingStarSS_12: -1767779651477301278
+      BlueShootingStarSS_13: 2266885926177899680
+      BlueShootingStarSS_14: 8606403307959346064
+      BlueShootingStarSS_15: 1567566319148960216
+      BlueShootingStarSS_16: 8805206156113745537
+      BlueShootingStarSS_17: -1184899427866318395
+      BlueShootingStarSS_2: -4212016475253762339
+      BlueShootingStarSS_3: -1425637596422190440
+      BlueShootingStarSS_4: 8291035865869227377
+      BlueShootingStarSS_5: 2921403394966470205
+      BlueShootingStarSS_6: 4138289063591260192
+      BlueShootingStarSS_7: -4670742212376060879
+      BlueShootingStarSS_8: -4547833963787946329
+      BlueShootingStarSS_9: 7994114553384188607
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

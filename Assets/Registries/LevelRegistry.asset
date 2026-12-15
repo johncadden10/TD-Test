@@ -22,7 +22,7 @@ MonoBehaviour:
       sceneName: Level
       essenceReward: 150
       worldIndex: 0
-      mapPosition: {x: 0, y: 0}
+      mapPosition: {x: -360, y: 0}
       connections: 01000000
       preview: {fileID: 0}
       enemyTypes:
@@ -38,7 +38,7 @@ MonoBehaviour:
       sceneName: Level
       essenceReward: 200
       worldIndex: 1
-      mapPosition: {x: 120, y: 50}
+      mapPosition: {x: -240, y: 50}
       connections: 0000000002000000
       preview: {fileID: 0}
       enemyTypes:
@@ -55,7 +55,7 @@ MonoBehaviour:
       sceneName: Level
       essenceReward: 300
       worldIndex: 2
-      mapPosition: {x: 160, y: 240}
+      mapPosition: {x: -200, y: 240}
       connections: 0100000003000000
       preview: {fileID: 0}
       enemyTypes:
@@ -72,7 +72,7 @@ MonoBehaviour:
       sceneName: Level
       essenceReward: 500
       worldIndex: 3
-      mapPosition: {x: 260, y: 160}
+      mapPosition: {x: -100, y: 160}
       connections: 0200000004000000
       preview: {fileID: 0}
       enemyTypes:
@@ -90,7 +90,7 @@ MonoBehaviour:
       sceneName: Level
       essenceReward: 550
       worldIndex: 4
-      mapPosition: {x: 280, y: 20}
+      mapPosition: {x: -80, y: 20}
       connections: 0300000005000000
       preview: {fileID: 0}
       enemyTypes:
@@ -108,7 +108,7 @@ MonoBehaviour:
       sceneName: Level
       essenceReward: 600
       worldIndex: 5
-      mapPosition: {x: 240, y: -140}
+      mapPosition: {x: -120, y: -140}
       connections: 0400000006000000
       preview: {fileID: 0}
       enemyTypes:
@@ -127,7 +127,7 @@ MonoBehaviour:
       sceneName: Level
       essenceReward: 800
       worldIndex: 6
-      mapPosition: {x: 360, y: -220}
+      mapPosition: {x: 0, y: -220}
       connections: 0500000007000000
       preview: {fileID: 0}
       enemyTypes:
@@ -146,7 +146,7 @@ MonoBehaviour:
       sceneName: Level
       essenceReward: 850
       worldIndex: 7
-      mapPosition: {x: 480, y: -120}
+      mapPosition: {x: 120, y: -120}
       connections: 0600000008000000
       preview: {fileID: 0}
       enemyTypes:
@@ -166,7 +166,7 @@ MonoBehaviour:
       sceneName: Level
       essenceReward: 950
       worldIndex: 8
-      mapPosition: {x: 520, y: 20}
+      mapPosition: {x: 160, y: 20}
       connections: 0700000009000000
       preview: {fileID: 0}
       enemyTypes:
@@ -186,7 +186,7 @@ MonoBehaviour:
       sceneName: Level
       essenceReward: 1150
       worldIndex: 9
-      mapPosition: {x: 440, y: 140}
+      mapPosition: {x: 80, y: 140}
       connections: 080000000a000000
       preview: {fileID: 0}
       enemyTypes:
@@ -199,6 +199,49 @@ MonoBehaviour:
       towerSlotCount: 4
       layoutPrefab: {fileID: 2974435398913908714, guid: 1bc09d0bf8e6f6d4780257be9cb8b676, type: 3}
       waves: {fileID: 11400000, guid: d2f097b8de263014fb735bc7d60d9f5a, type: 2}
+      startingEcto: 125
+      tutorial: {fileID: 0}
+      music: {fileID: 0}
+    - levelId: world1_level11
+      displayName: Level 1-11
+      sceneName: Level
+      essenceReward: 1500
+      worldIndex: 9
+      mapPosition: {x: 180, y: 260}
+      connections: 0a0000000c000000
+      preview: {fileID: 0}
+      enemyTypes:
+      - red_star
+      - yellow_star
+      - blue_star
+      - red_shooting_star
+      - yellow_shooting_star
+      - blue_shooting_star
+      - constellations
+      towerSlotCount: 4
+      layoutPrefab: {fileID: 2974435398913908714, guid: c31675c970094cc4ba664d7cb085f93d, type: 3}
+      waves: {fileID: 11400000, guid: 1a7f70dea00fae14383822d852fe8193, type: 2}
+      startingEcto: 125
+      tutorial: {fileID: 0}
+      music: {fileID: 0}
+    - levelId: world1_level12
+      displayName: Level 1-12
+      sceneName: Level
+      essenceReward: 2000
+      worldIndex: 11
+      mapPosition: {x: 330, y: 300}
+      connections: 0a0000000c000000
+      preview: {fileID: 0}
+      enemyTypes:
+      - red_star
+      - yellow_star
+      - blue_star
+      - protostar
+      - constellations
+      - galaxy
+      towerSlotCount: 4
+      layoutPrefab: {fileID: 2974435398913908714, guid: 29103b3e92fce5942a8ae705ecccbf7a, type: 3}
+      waves: {fileID: 11400000, guid: 11eebd9af570db24e9bd899d2caa7df6, type: 2}
       startingEcto: 125
       tutorial: {fileID: 0}
       music: {fileID: 0}
