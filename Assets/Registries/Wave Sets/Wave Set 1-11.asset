@@ -193,12 +193,6 @@ MonoBehaviour:
       belted: 0
       fused: 0
       constellation: 0
-    - enemyPrefab: {fileID: 3903896035924657682, guid: 813cbaadc54dc4c4392a0642fca5297a, type: 3}
-      count: 1
-      spawnInterval: 0.5
-      belted: 0
-      fused: 0
-      constellation: 0
     timeBetweenGroups: 2
   - waveName: Round 12
     useCustomWave: 1
@@ -210,8 +204,8 @@ MonoBehaviour:
       belted: 0
       fused: 0
       constellation: 1
-    - enemyPrefab: {fileID: 3903896035924657682, guid: 75968a9801bfcc44da00d5bf7d14314f, type: 3}
-      count: 3
+    - enemyPrefab: {fileID: 3903896035924657682, guid: 0fbb337121f93e441bbf1464be207f10, type: 3}
+      count: 4
       spawnInterval: 1.5
       belted: 0
       fused: 0

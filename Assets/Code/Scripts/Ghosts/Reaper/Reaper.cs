@@ -31,6 +31,7 @@ public class Reaper : Ghost
     private float spawnTime;
     private float progress;
     private bool isGenerating;
+    public override float PreviewRange => 0f;
 
     private void OnEnable() { all.Add(this); }
     private void OnDisable() { all.Remove(this); }

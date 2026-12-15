@@ -44,6 +44,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a6dffeb3bf007954c8f846a35ae7f59e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  duration: 1.5
-  cooldown: 0.05
+  duration: 0.25
+  cooldown: 0.02
   lifetimeMultiplier: 1.5

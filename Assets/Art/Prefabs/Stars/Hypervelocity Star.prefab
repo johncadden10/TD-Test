@@ -18,6 +18,7 @@ GameObject:
   - component: {fileID: -6407747852262008338}
   - component: {fileID: 8953341586665828106}
   - component: {fileID: 1587453303649209397}
+  - component: {fileID: -6859425015070640733}
   m_Layer: 6
   m_Name: Hypervelocity Star
   m_TagString: Enemy
@@ -252,3 +253,23 @@ MonoBehaviour:
   strength: 0.7
   flashColor: {r: 1, g: 1, b: 1, a: 1}
   skipStatusDamage: 0
+--- !u!114 &-6859425015070640733
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3903896035924657682}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4fbfa5fb0d089574a83b9590341fb390, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  burnTint: {r: 1, g: 0.6, b: 0.25, a: 1}
+  chillTint: {r: 0.55, g: 0.8, b: 1, a: 1}
+  weakenTint: {r: 0.6, g: 0.6, b: 0.6, a: 1}
+  fadeSpeed: 5
+  stunOverlayPrefab: {fileID: 8324428713672905780, guid: ff499f40232388c4ebf1e17231323fcb, type: 3}
+  stunOffset: {x: 0, y: 0}
+  vulnerableOverlayPrefab: {fileID: 2463869706264459196, guid: f3d6a83af93748b45a8989b2f2023aa1, type: 3}
+  vulnerableOffset: {x: 0, y: 0}

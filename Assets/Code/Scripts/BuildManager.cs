@@ -14,12 +14,17 @@ public class BuildManager : MonoBehaviour
     [Header("Testing (used only if no loadout was committed)")]
     [SerializeField] private TowerDefinition[] testTowers;
 
+    [Header("Range Preview")]
+    [SerializeField] private SpriteRenderer rangeRing;     // a circle sprite, in the scene (not on a Canvas)
+
+
     private LevelLoadout.Entry selected;
     private readonly Dictionary<string, float> cooldownEnd = new Dictionary<string, float>();
     private bool isHolding;
     private bool isDragging;
     private Plot hovered;
     private Vector2 pressStart;
+    private Transform probeHolder;
 
     public LevelLoadout.Entry Selected => selected;
     public bool ExercismActive { get; private set; }
@@ -51,6 +56,7 @@ public class BuildManager : MonoBehaviour
 
         previewRenderer.sprite = entry.tower.icon;
         previewRenderer.gameObject.SetActive(true);
+        ShowRing(GetPreviewRange(entry));
     }
 
     public void ClearSelection()
@@ -59,6 +65,7 @@ public class BuildManager : MonoBehaviour
         isHolding = false;
         isDragging = false;
         previewRenderer.gameObject.SetActive(false);
+        HideRing();
     }
 
     private void Update()
@@ -85,6 +92,12 @@ public class BuildManager : MonoBehaviour
 
         bool overUI = EventSystem.current != null && EventSystem.current.IsPointerOverGameObject();
         UpdateHover(world, !overUI);
+        if (rangeRing != null && rangeRing.gameObject.activeSelf)
+        {
+            Vector3 p = (hovered != null && hovered.Occupant == null) ? hovered.transform.position : world;
+            p.z = 0f;
+            rangeRing.transform.position = p;
+        }
 
         // click-then-click mode: the tool is already selected, so this click targets a plot
         if (Input.GetMouseButtonDown(0) && !isHolding && !overUI)
@@ -185,6 +198,7 @@ public class BuildManager : MonoBehaviour
         pressStart = Input.mousePosition;
         previewRenderer.sprite = crucifixIcon;
         previewRenderer.gameObject.SetActive(true);
+        HideRing();
     }
 
     public void ClearCrucifix()
@@ -193,6 +207,7 @@ public class BuildManager : MonoBehaviour
         isHolding = false;
         isDragging = false;
         previewRenderer.gameObject.SetActive(false);
+        HideRing();
     }
 
     public bool CancelTool()
@@ -201,5 +216,44 @@ public class BuildManager : MonoBehaviour
         ClearSelection();
         ClearCrucifix();
         return had;
+    }
+
+    private float GetPreviewRange(LevelLoadout.Entry entry)
+    {
+        Ghost prefabGhost = entry.tower.prefab.GetComponent<Ghost>();
+        if (prefabGhost == null || prefabGhost.PreviewRange <= 0f) return 0f;
+
+        int tier = LevelUpgradeManager.main != null ? LevelUpgradeManager.main.GetTier(entry.tower.towerId) : 0;
+        if (tier == 0) return prefabGhost.PreviewRange;
+
+        if (probeHolder == null)
+        {
+            probeHolder = new GameObject("RangeProbe").transform;
+            probeHolder.SetParent(transform);
+            probeHolder.gameObject.SetActive(false);   // children never run Awake or Start
+        }
+
+        GameObject probe = Instantiate(entry.tower.prefab, probeHolder);
+        Ghost g = probe.GetComponent<Ghost>();
+        g.Initialize(entry.tower.towerId, entry.pathIndex);
+        float range = g.PreviewRange;
+        Destroy(probe);
+        return range;
+    }
+
+    private void ShowRing(float range)
+    {
+        if (rangeRing == null) return;
+
+        if (range <= 0f || rangeRing.sprite == null) { rangeRing.gameObject.SetActive(false); return; }
+
+        float spriteWidth = rangeRing.sprite.bounds.size.x;
+        rangeRing.transform.localScale = Vector3.one * (range * 2f / spriteWidth);
+        rangeRing.gameObject.SetActive(true);
+    }
+
+    private void HideRing()
+    {
+        if (rangeRing != null) rangeRing.gameObject.SetActive(false);
     }
 }

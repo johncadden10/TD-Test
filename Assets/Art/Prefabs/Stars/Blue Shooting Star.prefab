@@ -20,6 +20,7 @@ GameObject:
   - component: {fileID: 5619773378750351037}
   - component: {fileID: -5822036668189646462}
   - component: {fileID: 3472011254574330398}
+  - component: {fileID: 7531347396941994425}
   m_Layer: 6
   m_Name: Blue Shooting Star
   m_TagString: Enemy
@@ -85,7 +86,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 1384647961
   m_SortingLayer: 1
-  m_SortingOrder: 4
+  m_SortingOrder: 6
   m_Sprite: {fileID: 1795733921521743381, guid: 7f105a5dc8ad21149ab80f82aec21a38, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
@@ -235,9 +236,15 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   boltPrefab: {fileID: 1551245117614602980, guid: 0c2f40404a53bfb4ca951d94179f0e1a, type: 3}
+  visual: {fileID: 0}
   range: 5
   fireInterval: 1.25
   lifetimeDamage: 2
+  faceMode: 1
+  spriteFacingOffset: 0
+  turnSpeed: 540
+  returnToRestWhenIdle: 0
+  artFacesRight: 1
 --- !u!114 &5619773378750351037
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -308,3 +315,23 @@ MonoBehaviour:
   - 11
   - 7
   - 3
+--- !u!114 &7531347396941994425
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3903896035924657682}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4fbfa5fb0d089574a83b9590341fb390, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  burnTint: {r: 1, g: 0.6, b: 0.25, a: 1}
+  chillTint: {r: 0.55, g: 0.8, b: 1, a: 1}
+  weakenTint: {r: 0.6, g: 0.6, b: 0.6, a: 1}
+  fadeSpeed: 5
+  stunOverlayPrefab: {fileID: 8324428713672905780, guid: ff499f40232388c4ebf1e17231323fcb, type: 3}
+  stunOffset: {x: 0, y: 0}
+  vulnerableOverlayPrefab: {fileID: 2463869706264459196, guid: f3d6a83af93748b45a8989b2f2023aa1, type: 3}
+  vulnerableOffset: {x: 0, y: 0}

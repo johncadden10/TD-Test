@@ -49,6 +49,7 @@ public abstract class Ghost : MonoBehaviour
     // range upgrades (Yokai uses this as its blast radius)
     public float RangeMultiplier { get; set; } = 1f;
     public float TargetingRange => targetingRange * RangeMultiplier;
+    public virtual float PreviewRange => TargetingRange;
 
     // restoring lifetime, with optional overheal
     private float overhealHaste = 1f;
