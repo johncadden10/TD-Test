@@ -35,6 +35,7 @@ public class ConstellationNode : MonoBehaviour
 
     public void OnNodePressed()
     {
+        TutorialEvents.Raise("level_selected");
         ConstellationMapUI.main.OnNodeSelected(this);
     }
 }

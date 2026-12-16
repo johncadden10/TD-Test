@@ -20,6 +20,7 @@ public class KeybindManager : MonoBehaviour
         { KeybindAction.UpgradeSlot3, KeyCode.Alpha3 },    { KeybindAction.UpgradeSlot4, KeyCode.Alpha4 },
         { KeybindAction.Crucifix, KeyCode.LeftShift },
         { KeybindAction.GameSpeed, KeyCode.Space },
+        { KeybindAction.UpgradeInfo, KeyCode.Tab }
     };
 
     private static readonly KeyCode[] allKeys = (KeyCode[])Enum.GetValues(typeof(KeyCode));

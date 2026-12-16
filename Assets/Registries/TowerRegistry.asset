@@ -40,14 +40,14 @@ MonoBehaviour:
       - upgradeId: phantom_1_2
         displayName: Seeking Stars
         description: Orbs gain advanced tracking onto new stars.
-        cost: 325
+        cost: 125
         ectoCost: 300
         modifierPrefab: {fileID: 735922247001707355, guid: 588300c23bea81b4fa47cf18bf1a2120, type: 3}
         icon: {fileID: -7518117131340026925, guid: db85df4715de1d1458125262832ac90e, type: 3}
       - upgradeId: phantom_1_3
         displayName: Orbliteration
         description: Fires five orbs in different directions that track down stars.
-        cost: 525
+        cost: 325
         ectoCost: 575
         modifierPrefab: {fileID: 735922247001707355, guid: 507750827b9462042938f665329daaea, type: 3}
         icon: {fileID: 8911441212607079770, guid: 65f372ee9688ed143804c085aca8f45d, type: 3}
@@ -65,15 +65,15 @@ MonoBehaviour:
         displayName: Orb Growth
         description: Orbs increase in size and damage as they travel. Phantoms gain
           slightly increased range.
-        cost: 350
-        ectoCost: 325
+        cost: 200
+        ectoCost: 275
         modifierPrefab: {fileID: 735922247001707355, guid: f59fecee314152248ba238be46ed40f3, type: 3}
         icon: {fileID: -7518117131340026925, guid: db85df4715de1d1458125262832ac90e, type: 3}
       - upgradeId: phantom_2_3
         displayName: Scorched Earth
         description: Orbs leave temporary flames on the field where any stars were
           hit.
-        cost: 600
+        cost: 375
         ectoCost: 400
         modifierPrefab: {fileID: 735922247001707355, guid: f356c5073b0bff34abcf7a70d312c05b, type: 3}
         icon: {fileID: 8911441212607079770, guid: 65f372ee9688ed143804c085aca8f45d, type: 3}
@@ -369,8 +369,8 @@ MonoBehaviour:
         icon: {fileID: -7518117131340026925, guid: db85df4715de1d1458125262832ac90e, type: 3}
       - upgradeId: spirit_1_3
         displayName: Brittle
-        description: 'Chilled stars are weakened and vulnerable, dealing less damage
-          and taking additional damage from outside sources. '
+        description: 'Chilled stars become vulnerable, taking additional damage from
+          outside sources. '
         cost: 300
         ectoCost: 400
         modifierPrefab: {fileID: 1419669052618122590, guid: 31df59822d12e7d4d8ebf23b716a3b2d, type: 3}
@@ -380,14 +380,15 @@ MonoBehaviour:
       tiers:
       - upgradeId: spirit_2_1
         displayName: Improved Aura
-        description: Ice beams can hit every star in the radius.
+        description: Ice beams can hit up to 5 stars in the radius.
         cost: 50
         ectoCost: 175
         modifierPrefab: {fileID: 1419669052618122590, guid: 4be54e75a1185dc4ca2e198efaaa22ab, type: 3}
         icon: {fileID: -8076217689053580427, guid: a3da3c9ad31fc1048bd171b08ff14d9a, type: 3}
       - upgradeId: spirit_2_2
         displayName: Frostbite
-        description: When spirit takes damage, temporarily chill every star on screen.
+        description: When spirit takes damage, temporarily chill and weaken every
+          star on screen.
         cost: 275
         ectoCost: 275
         modifierPrefab: {fileID: 1419669052618122590, guid: 41a1f26d3cbfdb149b215bf8d7600b1d, type: 3}

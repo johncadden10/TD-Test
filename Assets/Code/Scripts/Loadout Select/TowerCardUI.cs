@@ -31,6 +31,7 @@ public class TowerCardUI : MonoBehaviour
 
     public void OnCardPressed()
     {
+        TutorialEvents.Raise("ghost_equipped");
         gridUI.OnTowerSelected(towerData);
     }
 }

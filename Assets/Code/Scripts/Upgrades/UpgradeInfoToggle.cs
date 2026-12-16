@@ -15,6 +15,11 @@ public class UpgradeInfoToggle : MonoBehaviour
         button.onClick.AddListener(Toggle);
     }
 
+    private void Update()
+    {
+        if (KeybindManager.Pressed(KeybindAction.UpgradeInfo)) Toggle();
+    }
+
     private void OnDestroy()
     {
         ShowInfo = false;

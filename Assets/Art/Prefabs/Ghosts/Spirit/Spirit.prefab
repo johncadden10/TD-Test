@@ -200,12 +200,12 @@ MonoBehaviour:
   beamWidth: 0.1
   beamShowTime: 0.25
   chillMultiplier: 0.5
-  chillDuration: 2
-  vulnerableMultiplier: 1.3
-  weakenMultiplier: 0.7
-  debuffDuration: 4
-  snapDuration: 3
-  snapCooldown: 5
+  chillDuration: 3
+  vulnerableMultiplier: 1.5
+  debuffDuration: 5
+  snapDuration: 6
+  snapCooldown: 3
+  weakenMultiplier: 0.2
   snapEffectPrefab: {fileID: 1157764077424845484, guid: ed75b1450993f3144adc251043b21a84, type: 3}
 --- !u!212 &7772026589525654002
 SpriteRenderer:

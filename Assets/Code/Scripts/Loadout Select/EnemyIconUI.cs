@@ -22,6 +22,7 @@ public class EnemyIconUI : MonoBehaviour
 
     public void OnIconPressed()
     {
+        TutorialEvents.Raise("star_info_pressed");
         previewUI.ShowEnemyInfo(enemyId);
     }
 }

@@ -21,7 +21,10 @@ public static class GameSpeed
     {
         Speed = Mathf.Clamp(speed, 0.25f, 8f);
         Apply();
+        OnSpeedChanged?.Invoke();
     }
+
+    public static event System.Action OnSpeedChanged;
 
     public static void Pause()  { pauseCount++; Apply(); }
     public static void Resume() { pauseCount = Mathf.Max(0, pauseCount - 1); Apply(); }

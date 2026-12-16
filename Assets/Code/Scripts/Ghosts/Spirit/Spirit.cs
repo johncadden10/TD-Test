@@ -15,41 +15,93 @@ public class Spirit : Ghost
 
     [Header("Frost Debuffs (1-3)")]
     [SerializeField] private float vulnerableMultiplier = 1.3f;
-    [SerializeField] private float weakenMultiplier = 0.7f;
     [SerializeField] private float debuffDuration = 4f;
 
     [Header("Cold Snap (2-2)")]
     [SerializeField] private float snapDuration = 3f;
     [SerializeField] private float snapCooldown = 15f;
+    [SerializeField] private float weakenMultiplier = 0.7f;
     [SerializeField] private GameObject snapEffectPrefab; // optional
 
     // set by upgrade modifiers
+    public int MaxBeamTargets { get; set; } = 1;
     public bool FreezeOnHit { get; set; }
     public bool PermanentChill { get; set; }
     public bool DebuffsChilled { get; set; }
-    public bool HitsAll { get; set; }
     public bool ColdSnap { get; set; }
+
+    private readonly List<Health> lockedStars = new List<Health>();
 
     private float nextSnapAllowed;
     private Material runtimeBeamMaterial;
 
     private void OnEnable()  { OnLifetimeReduced += HandleDamaged; }
     private void OnDisable() { OnLifetimeReduced -= HandleDamaged; }
+    public override void OnAttackFire() { }
 
     // ---- the beam attack (called by the OnAttackFire animation event) ----
     protected override void Shoot()
     {
-        Vector2 origin = firingPoint != null ? (Vector2)firingPoint.position : (Vector2)transform.position;
+        FireBeams();
+    }
 
-        if (HitsAll)
+    protected override void OnAttackStarted()
+    {
+        lockedStars.Clear();
+
+        if (MaxBeamTargets <= 1)
         {
-            foreach (Health h in StarsWithin(TargetingRange)) Strike(h, origin);
+            Health h = target != null ? target.GetComponentInParent<Health>() : null;
+            if (h != null) lockedStars.Add(h);
+            return;
         }
-        else if (target != null)
+
+        // the furthest stars along the track, within range right now
+        List<Health> candidates = StarsWithin(TargetingRange);
+        candidates.RemoveAll(h => !IsValidTarget(h.transform));
+        candidates.Sort((a, b) => Remaining(a).CompareTo(Remaining(b)));   // smallest distance left = furthest along
+
+        for (int i = 0; i < candidates.Count && i < MaxBeamTargets; i++)
+            lockedStars.Add(candidates[i]);
+    }
+
+    public override void OnAttackEnd()
+    {
+        FireBeams();
+        base.OnAttackEnd();   // resets the cooldown and the attack lock
+    }
+
+    private void FireBeams()
+    {
+        Vector2 origin = firingPoint != null ? (Vector2)firingPoint.position : (Vector2)transform.position;
+        int slots = Mathf.Max(1, MaxBeamTargets);
+        var chosen = new List<Health>();
+
+        // 1. the stars locked when the attack began, if still alive, even outside the radius now
+        foreach (Health h in lockedStars)
+            if (h != null && h.IsTargetable && chosen.Count < slots)
+                chosen.Add(h);
+
+        // 2. any free slots go to the furthest-along stars currently in the radius
+        if (chosen.Count < slots)
         {
-            Health h = target.GetComponentInParent<Health>();
-            if (h != null) Strike(h, origin);
+            List<Health> candidates = StarsWithin(TargetingRange);
+            candidates.RemoveAll(h => chosen.Contains(h) || !IsValidTarget(h.transform));
+            candidates.Sort((a, b) => Remaining(a).CompareTo(Remaining(b)));
+
+            for (int i = 0; i < candidates.Count && chosen.Count < slots; i++)
+                chosen.Add(candidates[i]);
         }
+
+        foreach (Health h in chosen) Strike(h, origin);
+
+        lockedStars.Clear();
+    }
+
+    private static float Remaining(Health h)
+    {
+        EnemyMovement m = h.GetComponent<EnemyMovement>();
+        return m != null ? m.DistanceRemaining : float.MaxValue;
     }
 
     private void Strike(Health h, Vector2 origin)
@@ -76,7 +128,6 @@ public class Spirit : Ghost
         if (DebuffsChilled)                                      // 1-3
         {
             sc.AddVulnerable(vulnerableMultiplier, debuffDuration);
-            sc.AddWeaken(weakenMultiplier, debuffDuration);
         }
     }
 
@@ -105,7 +156,7 @@ public class Spirit : Ghost
             if (sc == null) continue;
 
             sc.AddSlow(chillMultiplier, snapDuration, true);
-            if (sc.IsChilled) sc.Stun(snapDuration);
+            if (sc.IsChilled) sc.AddWeaken(weakenMultiplier, snapDuration);  
         }
 
         if (snapEffectPrefab != null)

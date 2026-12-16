@@ -33,7 +33,7 @@ MonoBehaviour:
   - text: Star info can also be seen by clicking on stars shown on the right side
       of the screen.
     highlightId: 
-    waitForEvent: 
+    waitForEvent: star_info_pressed
     delayBefore: 0
     freezeGame: 0
     position: 1

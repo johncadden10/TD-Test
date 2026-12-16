@@ -43,6 +43,7 @@ public class VictoryScreen : MonoBehaviour
             card.GetComponent<UnlockedGhostCard>().Setup(t);
         }
 
+        GameSpeed.SetSpeed(1f);
         GameSpeed.Pause();
         panel.SetActive(true);
         StartCoroutine(CountUp(result.essence));

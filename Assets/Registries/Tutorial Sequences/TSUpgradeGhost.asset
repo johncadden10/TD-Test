@@ -19,7 +19,7 @@ MonoBehaviour:
       on the loose dirt to activate the gravestone.
     highlightId: tutorial_tile_2
     waitForEvent: ghost_placed
-    delayBefore: 3
+    delayBefore: 2.5
     freezeGame: 1
     position: 2
   - text: Activated gravestones will periodically spawn souls that can be collected
@@ -30,15 +30,22 @@ MonoBehaviour:
     delayBefore: 0
     freezeGame: 0
     position: 2
+  - text: Wait for a soul to spawn from an activated gravestone, then collect it
+      by clicking or dragging over it.
+    highlightId: 
+    waitForEvent: soul_collected
+    delayBefore: 0
+    freezeGame: 0
+    position: 2
   - text: Ecto is also used for upgrading ghosts. A ghost's upgrade button can be
       found to the right of their summon button.
     highlightId: upgrade_slot_0
     waitForEvent: 
-    delayBefore: 6
+    delayBefore: 0
     freezeGame: 1
     position: 1
   - text: Save up enough ecto to purchase the upgrade.
-    highlightId: 
+    highlightId: upgrade_slot_0
     waitForEvent: upgrade_ghost
     delayBefore: 0
     freezeGame: 0
@@ -48,5 +55,5 @@ MonoBehaviour:
     highlightId: 
     waitForEvent: 
     delayBefore: 0
-    freezeGame: 0
-    position: 2
+    freezeGame: 1
+    position: 1

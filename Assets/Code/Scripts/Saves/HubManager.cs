@@ -98,6 +98,7 @@ public class HubManager : MonoBehaviour
         if (!levelRegistry.IsWorldUnlocked(worldIndex, SaveManager.main.CurrentSave))
             return;
 
+        TutorialEvents.Raise("level_select_opened");
         worldSelectPanel.SetActive(false);
         levelSelectPanel.SetActive(true);
         constellationMapUI.LoadWorld(worldIndex);

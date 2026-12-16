@@ -1,7 +1,12 @@
 using UnityEngine;
 
-// Path 2-1: the beam hits every star in range
+// Path 2-1: beams strike several stars at once
 public class MultiBeamModifier : SpiritModifier
 {
-    protected override void Apply() { spirit.HitsAll = true; }
+    [SerializeField] private int beamCount = 5;
+
+    protected override void Apply()
+    {
+        spirit.MaxBeamTargets = Mathf.Max(spirit.MaxBeamTargets, beamCount);
+    }
 }

@@ -32,7 +32,7 @@ MonoBehaviour:
   - text: Select the phantom to summon.
     highlightId: build_slot_0
     waitForEvent: ghost_selected
-    delayBefore: 3
+    delayBefore: 2
     freezeGame: 1
     position: 2
   - text: Click the highlighted tile to summon the phantom.

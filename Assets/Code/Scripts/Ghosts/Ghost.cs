@@ -112,6 +112,8 @@ public abstract class Ghost : MonoBehaviour
     private bool isDying;
     private bool isAttackAnimationPlaying = false;
     private List<GhostModifier> modifiers = new List<GhostModifier>();
+    // called the moment an attack begins (animation start, or just before an instant shot)
+    protected virtual void OnAttackStarted() { }
 
     private Transform lockedTarget;
     private Vector2 lockedPos;
@@ -161,10 +163,12 @@ public abstract class Ghost : MonoBehaviour
                 lockedTarget = target;
                 lockedPos = target.position;
                 hasLock = true;
+                OnAttackStarted();                 // new
                 towerAnimator.SetAttacking();
             }
             else
             {
+                OnAttackStarted();                 // new
                 Shoot();
                 timeUntilFire = 0f;
             }

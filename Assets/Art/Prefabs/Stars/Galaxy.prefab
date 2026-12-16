@@ -217,7 +217,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 458c28f62e34723419650d66703e6863, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  immuneToColdSlow: 0
+  immuneToColdSlow: 1
   burnDps: 3
   burnDuration: 3
   burnTickInterval: 1

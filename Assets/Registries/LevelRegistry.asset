@@ -20,7 +20,7 @@ MonoBehaviour:
     - levelId: world1_level1
       displayName: Level 1-1
       sceneName: Level
-      essenceReward: 150
+      essenceReward: 50
       worldIndex: 0
       mapPosition: {x: -360, y: 0}
       connections: 01000000
@@ -53,7 +53,7 @@ MonoBehaviour:
     - levelId: world1_level3
       displayName: Level 1-3
       sceneName: Level
-      essenceReward: 300
+      essenceReward: 400
       worldIndex: 2
       mapPosition: {x: -200, y: 240}
       connections: 0100000003000000
@@ -70,7 +70,7 @@ MonoBehaviour:
     - levelId: world1_level4
       displayName: Level 1-4
       sceneName: Level
-      essenceReward: 500
+      essenceReward: 750
       worldIndex: 3
       mapPosition: {x: -100, y: 160}
       connections: 0200000004000000
@@ -88,7 +88,7 @@ MonoBehaviour:
     - levelId: world1_level5
       displayName: Level 1-5
       sceneName: Level
-      essenceReward: 550
+      essenceReward: 1000
       worldIndex: 4
       mapPosition: {x: -80, y: 20}
       connections: 0300000005000000
@@ -106,7 +106,7 @@ MonoBehaviour:
     - levelId: world1_level6
       displayName: Level 1-6
       sceneName: Level
-      essenceReward: 600
+      essenceReward: 1200
       worldIndex: 5
       mapPosition: {x: -120, y: -140}
       connections: 0400000006000000
@@ -125,7 +125,7 @@ MonoBehaviour:
     - levelId: world1_level7
       displayName: Level 1-7
       sceneName: Level
-      essenceReward: 800
+      essenceReward: 1250
       worldIndex: 6
       mapPosition: {x: 0, y: -220}
       connections: 0500000007000000
@@ -144,7 +144,7 @@ MonoBehaviour:
     - levelId: world1_level8
       displayName: Level 1-8
       sceneName: Level
-      essenceReward: 850
+      essenceReward: 1200
       worldIndex: 7
       mapPosition: {x: 120, y: -120}
       connections: 0600000008000000
@@ -164,7 +164,7 @@ MonoBehaviour:
     - levelId: world1_level9
       displayName: Level 1-9
       sceneName: Level
-      essenceReward: 950
+      essenceReward: 1200
       worldIndex: 8
       mapPosition: {x: 160, y: 20}
       connections: 0700000009000000
@@ -184,7 +184,7 @@ MonoBehaviour:
     - levelId: world1_level10
       displayName: Level 1-10
       sceneName: Level
-      essenceReward: 1150
+      essenceReward: 1200
       worldIndex: 9
       mapPosition: {x: 80, y: 140}
       connections: 080000000a000000

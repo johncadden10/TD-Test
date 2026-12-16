@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ad42f79113117ef459bcc4a10cee08e7, type: 3}
+  m_Name: TSOpenGame
+  m_EditorClassIdentifier: 
+  sequenceId: tutorial_hub0
+  repeatable: 0
+  steps:
+  - text: Welcome to Ghoulaxy! Click on the level select button in the middle of
+      the screen to get started
+    highlightId: painting_button
+    waitForEvent: level_select_opened
+    delayBefore: 0
+    freezeGame: 0
+    position: 2
+  - text: Click on the star level icon.
+    highlightId: hub_ghosts_button
+    waitForEvent: level_selected
+    delayBefore: 0
+    freezeGame: 0
+    position: 0
+  - text: Click the enter level button on the bottom of the screen.
+    highlightId: 
+    waitForEvent: level_confirmed
+    delayBefore: 0
+    freezeGame: 0
+    position: 0
+  - text: The phantom is currently the only ghost unlocked. Select it from the left
+      side of the screen to equip it to your loadout.
+    highlightId: 
+    waitForEvent: ghost_equipped
+    delayBefore: 0
+    freezeGame: 0
+    position: 2
+  - text: Now that you have equipped your ghost, click the enter level button in
+      bottom right to begin!
+    highlightId: 
+    waitForEvent: level_entered
+    delayBefore: 0
+    freezeGame: 0
+    position: 2

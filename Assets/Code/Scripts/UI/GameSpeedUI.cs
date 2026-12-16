@@ -1,48 +1,59 @@
 using UnityEngine;
-using TMPro;
+using UnityEngine.UI;
 
 public class GameSpeedUI : MonoBehaviour
 {
-    [SerializeField] private float[] speeds = { 1f, 1.5f, 2f, 3f };
-    [SerializeField] private TextMeshProUGUI label; // optional
-    [SerializeField] private bool enableHotkeys = true;
+    [Header("Speeds")]
+    [SerializeField] private float normalSpeed = 1f;
+    [SerializeField] private float fastSpeed = 2f;
 
-    private int index;
+    [Header("Visuals")]
+    [SerializeField] private Image buttonImage;
+    [SerializeField] private Sprite normalSprite;   // shown at normal speed
+    [SerializeField] private Sprite fastSprite;     // shown at double speed
+
+    [Header("Testing")]
+    [SerializeField] private bool enableHotkeys = true;   // +, - and 0, for development only
 
     private void Start()
     {
-        index = Mathf.Max(0, System.Array.IndexOf(speeds, GameSpeed.Speed));
+        // every level starts at normal speed
+        GameSpeed.SetSpeed(normalSpeed);
         Refresh();
     }
 
-    // wire to a button's OnClick
-    public void Cycle()
+    private void OnEnable()
     {
-        index = (index + 1) % speeds.Length;
-        GameSpeed.SetSpeed(speeds[index]);
-        Refresh();
+        GameSpeed.OnSpeedChanged += Refresh;
     }
+
+    private void OnDisable()
+    {
+        GameSpeed.OnSpeedChanged -= Refresh;
+    }
+
+    // wire to the button's OnClick
+    public void Toggle()
+    {
+        if (GameSpeed.IsPaused) return;
+        GameSpeed.SetSpeed(IsFast ? normalSpeed : fastSpeed);
+    }
+
+    private bool IsFast => GameSpeed.Speed > normalSpeed + 0.01f;
 
     private void Update()
     {
+        if (KeybindManager.Pressed(KeybindAction.GameSpeed)) Toggle();
+
         if (!enableHotkeys) return;
-        
-        if (KeybindManager.Pressed(KeybindAction.GameSpeed)) Cycle();
-
-        if (Input.GetKeyDown(KeyCode.Equals)) Step(1);
-        if (Input.GetKeyDown(KeyCode.Minus))  Step(-1);
-        if (Input.GetKeyDown(KeyCode.Alpha0)) { index = 0; GameSpeed.SetSpeed(speeds[0]); Refresh(); }
-    }
-
-    private void Step(int dir)
-    {
-        index = Mathf.Clamp(index + dir, 0, speeds.Length - 1);
-        GameSpeed.SetSpeed(speeds[index]);
-        Refresh();
+        if (Input.GetKeyDown(KeyCode.Equals)) GameSpeed.SetSpeed(Mathf.Min(GameSpeed.Speed * 2f, 8f));
+        if (Input.GetKeyDown(KeyCode.Minus))  GameSpeed.SetSpeed(Mathf.Max(GameSpeed.Speed * 0.5f, 0.25f));
+        if (Input.GetKeyDown(KeyCode.Alpha0)) GameSpeed.SetSpeed(normalSpeed);
     }
 
     private void Refresh()
     {
-        if (label != null) label.text = $"{speeds[index]:0.#}x";
+        if (buttonImage == null) return;
+        buttonImage.sprite = IsFast ? fastSprite : normalSprite;
     }
 }

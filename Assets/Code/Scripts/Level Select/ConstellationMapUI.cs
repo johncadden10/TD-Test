@@ -108,6 +108,7 @@ public class ConstellationMapUI : MonoBehaviour
 
     public void OnConfirmPressed()
     {
+        TutorialEvents.Raise("level_confirmed");
         if (selectedNode == null) return;
         HubManager.main.OnLevelSelected(selectedNode.LevelData);
     }

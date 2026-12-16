@@ -148,6 +148,7 @@ public class Soul : MonoBehaviour
         finished = true;
 
         AudioManager.Play("SoulCollect");
+        TutorialEvents.Raise("soul_collected");
 
         all.Remove(this); // no more clicks, magnets or Reaper pulls
 

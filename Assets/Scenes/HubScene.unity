@@ -1796,6 +1796,7 @@ RectTransform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
+  - {fileID: 592037881}
   - {fileID: 1113521729}
   - {fileID: 1264414166}
   - {fileID: 334880371}
@@ -2063,7 +2064,6 @@ RectTransform:
   - {fileID: 1679332837}
   - {fileID: 1348517344}
   - {fileID: 1183632566}
-  - {fileID: 592037881}
   - {fileID: 57930776}
   m_Father: {fileID: 120386053}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -7422,16 +7422,16 @@ RectTransform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 592037880}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 159639705}
+  m_Father: {fileID: 120386053}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 734, y: 495}
+  m_AnchoredPosition: {x: -721, y: 481}
   m_SizeDelta: {x: 400, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &592037882
@@ -7488,8 +7488,8 @@ MonoBehaviour:
   m_fontSizeMin: 18
   m_fontSizeMax: 72
   m_fontStyle: 0
-  m_HorizontalAlignment: 4
-  m_VerticalAlignment: 256
+  m_HorizontalAlignment: 1
+  m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: 0
   m_characterHorizontalScale: 1
@@ -8328,6 +8328,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: PauseButton
       objectReference: {fileID: 0}
+    - target: {fileID: 795367173302001875, guid: a97141ded0411214e881527929cac575, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2663156670055086100, guid: a97141ded0411214e881527929cac575, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
@@ -9070,6 +9074,7 @@ GameObject:
   - component: {fileID: 882227349}
   - component: {fileID: 882227348}
   - component: {fileID: 882227351}
+  - component: {fileID: 882227352}
   m_Layer: 5
   m_Name: MainMenuButton
   m_TagString: Untagged
@@ -9204,6 +9209,22 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   sound: {fileID: 11400000, guid: ff3593864c8e1c24aa0be6223b973bad, type: 2}
+--- !u!114 &882227352
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 882227346}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 779de01e19707c442aa8432029a33961, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sequence: {fileID: 11400000, guid: f4111643ab573ca4086c09ef7fdfaaaf, type: 2}
+  minLevelsCompleted: 0
+  minEssence: 0
+  delay: 0
 --- !u!1 &893647453
 GameObject:
   m_ObjectHideFlags: 0
@@ -19221,6 +19242,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: PauseMenu
       objectReference: {fileID: 0}
+    - target: {fileID: 3605765494430285123, guid: 7e6b2f554985c3f468e268a499b3aeae, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 3958176914817163551, guid: 7e6b2f554985c3f468e268a499b3aeae, type: 3}
       propertyPath: m_Pivot.x
       value: 0.5
@@ -19606,6 +19631,7 @@ GameObject:
   - component: {fileID: 1792207979}
   - component: {fileID: 1792207978}
   - component: {fileID: 1792207981}
+  - component: {fileID: 1792207982}
   m_Layer: 5
   m_Name: PaintingButton
   m_TagString: Untagged
@@ -19741,6 +19767,20 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   sound: {fileID: 11400000, guid: ff3593864c8e1c24aa0be6223b973bad, type: 2}
+--- !u!114 &1792207982
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1792207976}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 83041997a68b1174694d97d4922de764, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  id: painting_button
+  worldSize: {x: 750, y: 550}
 --- !u!1 &1796420952
 GameObject:
   m_ObjectHideFlags: 0
