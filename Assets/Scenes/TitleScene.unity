@@ -7483,6 +7483,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: PauseMenu
       objectReference: {fileID: 0}
+    - target: {fileID: 3605765494430285123, guid: 7e6b2f554985c3f468e268a499b3aeae, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 3958176914817163551, guid: 7e6b2f554985c3f468e268a499b3aeae, type: 3}
       propertyPath: m_Pivot.x
       value: 0.5
@@ -7979,7 +7983,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 2122166613}
         m_TargetAssemblyTypeName: MainMenu, Assembly-CSharp
-        m_MethodName: QuitGame
+        m_MethodName: OnQuitPressed
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -9940,8 +9944,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: -186}
-  m_SizeDelta: {x: 400, y: 50}
+  m_AnchoredPosition: {x: 0, y: 37}
+  m_SizeDelta: {x: 1200, y: 800}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &726035552
 MonoBehaviour:
@@ -9963,7 +9967,47 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Nothing here yet...
+  m_text: 'Ghoulaxy in its current state is unfinished, and this version exists as
+    a demo / proof of concept. Many aspects of the game are subject to change. This
+    is widely a project to learn and familiarize myself with programming and game
+    development.
+
+
+    The following systems were scripted by or with assistance
+    from Claude Sonnet 5.5:
+
+    - Save file functionality
+
+    - Upgrade/Loadout
+    system
+
+    - Tutorial system implementation
+
+    - Placement accessibility options
+
+    -
+    Remappable keybinds
+
+    - Hit flash shaders
+
+    - Ghost targeting improvements
+
+
+    Art,
+    assets, music, sound effects, game design, ideation, and various scripting:
+
+    John
+    Cadden
+
+
+    Playtesters and feedback:
+
+    Jingyi Wang
+
+    Jonathan Hozempa
+
+    Koen
+    Valete'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -9990,15 +10034,15 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 36
-  m_fontSizeBase: 36
+  m_fontSize: 30
+  m_fontSizeBase: 30
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
   m_fontSizeMax: 72
   m_fontStyle: 0
   m_HorizontalAlignment: 2
-  m_VerticalAlignment: 512
+  m_VerticalAlignment: 256
   m_textAlignment: 65535
   m_characterSpacing: 0
   m_characterHorizontalScale: 1
@@ -19152,7 +19196,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &2096511974
 RectTransform:
   m_ObjectHideFlags: 0

@@ -28,7 +28,7 @@ MonoBehaviour:
     delayBefore: 0
     freezeGame: 0
     position: 0
-  - text: Click the enter level button on the bottom of the screen.
+  - text: Click the confirm level button on the bottom of the screen.
     highlightId: 
     waitForEvent: level_confirmed
     delayBefore: 0

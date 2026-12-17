@@ -65,7 +65,7 @@ MonoBehaviour:
       layoutPrefab: {fileID: 2974435398913908714, guid: c73fd9ba88fd57f4d82ffa4d9b4c72da, type: 3}
       waves: {fileID: 11400000, guid: 2dfcd6496c8b6194ca97e59db40cdbca, type: 2}
       startingEcto: 125
-      tutorial: {fileID: 0}
+      tutorial: {fileID: 11400000, guid: f2e4411fe61125b4dbaa954c1e499765, type: 2}
       music: {fileID: 0}
     - levelId: world1_level4
       displayName: Level 1-4

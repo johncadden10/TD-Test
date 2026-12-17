@@ -27,6 +27,7 @@ public class UpgradeInfoToggle : MonoBehaviour
 
     public static void Toggle()
     {
+        TutorialEvents.Raise("info_button_toggled");
         ShowInfo = !ShowInfo;
         OnChanged?.Invoke();
     }
